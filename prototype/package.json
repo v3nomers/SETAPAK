@@ -1,0 +1,30 @@
+{
+  "name": "setapak-clickable-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build && node scripts/prepare-hosting.mjs",
+    "build:firebase": "vite build --config vite.firebase.config.ts",
+    "preview:firebase": "vite preview --config vite.firebase.config.ts",
+    "start": "vinext start",
+    "check": "vinext check"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.3",
+    "@supabase/supabase-js": "^2.110.8",
+    "@vitejs/plugin-rsc": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vinext": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "^6.0.4",
+    "typescript": "latest"
+  }
+}
