@@ -1,0 +1,849 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/sjo75g",
+    "id": "sjo75g",
+    "slide": 1,
+    "layoutId": "80cc686d-e67e-4a20-89f4-91b4f786913b",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "d4c90500-bf11-4efa-8bda-ce2f41d15d4a",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#123B5D",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "80cc686d-e67e-4a20-89f4-91b4f786913b",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "d4c90500-bf11-4efa-8bda-ce2f41d15d4a",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "d4c90500-bf11-4efa-8bda-ce2f41d15d4a",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqt87qts",
+      "id": "1",
+      "bbox": [
+        1010,
+        -150,
+        420,
+        420
+      ],
+      "rotation": 0,
+      "geometry": "ellipse",
+      "fillColor": "#1B537B",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sr290vad",
+      "id": "2",
+      "bbox": [
+        1090,
+        480,
+        260,
+        260
+      ],
+      "rotation": 0,
+      "geometry": "ellipse",
+      "fillColor": "#0E304B",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvq90by",
+      "id": "3",
+      "bbox": [
+        0,
+        625,
+        1280,
+        95
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "fillColor": "#0A2B45",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ilk7ulsb",
+      "id": "4",
+      "bbox": [
+        875,
+        398,
+        47.6,
+        30.6
+      ],
+      "rotation": -8,
+      "geometry": "roundRect",
+      "fillColor": "#35A7E0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jmt83qtw",
+      "id": "5",
+      "bbox": [
+        932.8,
+        367.4,
+        47.6,
+        30.6
+      ],
+      "rotation": -8,
+      "geometry": "roundRect",
+      "fillColor": "#42C99A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4n29wva1",
+      "id": "6",
+      "bbox": [
+        990.6,
+        336.8,
+        47.6,
+        30.6
+      ],
+      "rotation": -8,
+      "geometry": "roundRect",
+      "fillColor": "#F4C542",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5obq5gbm",
+      "id": "7",
+      "bbox": [
+        1053.5,
+        275.6,
+        57.8,
+        57.8
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "★",
+      "textPreview": "★",
+      "resolvedFontSize": 42.51,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 42.51,
+        "typeface": "Aptos",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "★"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "★",
+          "resolvedTextStyle": {
+            "fontSize": 42.51,
+            "typeface": "Aptos",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "★",
+              "fontSize": 42.51,
+              "typeface": "Aptos",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2h4r65sf",
+      "id": "8",
+      "bbox": [
+        72,
+        70,
+        510,
+        28
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "GOLDEN BLUEPRINT → PROTOTYPE",
+      "textPreview": "GOLDEN BLUEPRINT → PROTOTYPE",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 14,
+        "typeface": "Aptos",
+        "color": "#F4C542",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GOLDEN BLUEPRINT → PROTOTYPE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GOLDEN BLUEPRINT → PROTOTYPE",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Aptos",
+            "color": "#F4C542",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "GOLDEN BLUEPRINT → PROTOTYPE",
+              "fontSize": 14,
+              "typeface": "Aptos",
+              "color": "#F4C542",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3id8fa90",
+      "id": "9",
+      "bbox": [
+        72,
+        136,
+        620,
+        84
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "SETAPAK",
+      "textPreview": "SETAPAK",
+      "resolvedFontSize": 66,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 66,
+        "typeface": "Aptos Display",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SETAPAK"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SETAPAK",
+          "resolvedTextStyle": {
+            "fontSize": 66,
+            "typeface": "Aptos Display",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SETAPAK",
+              "fontSize": 66,
+              "typeface": "Aptos Display",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vq5grap0",
+      "id": "10",
+      "bbox": [
+        72,
+        224,
+        620,
+        56
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "UI/UX Wireframe Pack v1",
+      "textPreview": "UI/UX Wireframe Pack v1",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 34,
+        "typeface": "Aptos Display",
+        "color": "#CFEAF7",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "UI/UX Wireframe Pack v1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "UI/UX Wireframe Pack v1",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "typeface": "Aptos Display",
+            "color": "#CFEAF7",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "UI/UX Wireframe Pack v1",
+              "fontSize": 34,
+              "typeface": "Aptos Display",
+              "color": "#CFEAF7"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upwfy58v",
+      "id": "11",
+      "bbox": [
+        72,
+        316,
+        520,
+        38
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "Belajar Bertahap, Tumbuh Hebat",
+      "textPreview": "Belajar Bertahap, Tumbuh Hebat",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 22,
+        "typeface": "Aptos",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Belajar Bertahap, Tumbuh Hebat"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Belajar Bertahap, Tumbuh Hebat",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Belajar Bertahap, Tumbuh Hebat",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hs7ytk76",
+      "id": "12",
+      "bbox": [
+        72,
+        374,
+        560,
+        76
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "Acuan visual untuk MVP usia 4–5 tahun\n13 layar inti • 4 misi pertama • siap diprototipekan",
+      "textPreview": "Acuan visual untuk MVP usia 4–5 tahun | 13 layar inti • 4 misi pertama • siap diprototipekan",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 19,
+        "typeface": "Aptos",
+        "color": "#CFE0EA",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Acuan visual untuk MVP usia 4–5 tahun"
+          },
+          {
+            "index": 2,
+            "text": "13 layar inti • 4 misi pertama • siap diprototipekan"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Acuan visual untuk MVP usia 4–5 tahun",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Aptos",
+            "color": "#CFE0EA",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Acuan visual untuk MVP usia 4–5 tahun",
+              "fontSize": 19,
+              "typeface": "Aptos",
+              "color": "#CFE0EA"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "13 layar inti • 4 misi pertama • siap diprototipekan",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Aptos",
+            "color": "#CFE0EA",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "13 layar inti • 4 misi pertama • siap diprototipekan",
+              "fontSize": 19,
+              "typeface": "Aptos",
+              "color": "#CFE0EA"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gryh0fql",
+      "id": "13",
+      "bbox": [
+        72,
+        504,
+        164,
+        36
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "fillColor": "#42C99A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3upgvupc",
+      "id": "14",
+      "bbox": [
+        80,
+        504,
+        148,
+        36
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "MVP USIA 4–5",
+      "textPreview": "MVP USIA 4–5",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Aptos",
+        "color": "#123B5D",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "MVP USIA 4–5"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "MVP USIA 4–5",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Aptos",
+            "color": "#123B5D",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "MVP USIA 4–5",
+              "fontSize": 14,
+              "typeface": "Aptos",
+              "color": "#123B5D",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itgz2p8r",
+      "id": "15",
+      "bbox": [
+        248,
+        504,
+        164,
+        36
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "fillColor": "#35A7E0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5w7yx47i",
+      "id": "16",
+      "bbox": [
+        256,
+        504,
+        148,
+        36
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "26 JULI 2026",
+      "textPreview": "26 JULI 2026",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Aptos",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "26 JULI 2026"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "26 JULI 2026",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Aptos",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "26 JULI 2026",
+              "fontSize": 14,
+              "typeface": "Aptos",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vyh4zqx",
+      "id": "17",
+      "bbox": [
+        72,
+        663,
+        480,
+        18
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "DIRECTION DECK • EDITABLE POWERPOINT",
+      "textPreview": "DIRECTION DECK • EDITABLE POWERPOINT",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "color": "#88AFC7",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "DIRECTION DECK • EDITABLE POWERPOINT"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "DIRECTION DECK • EDITABLE POWERPOINT",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Aptos",
+            "color": "#88AFC7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "DIRECTION DECK • EDITABLE POWERPOINT",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#88AFC7",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,2 @@
+import { t as cjsModuleRunnerPlugin } from "../cjs-Cxg_7upE.js";
+export { cjsModuleRunnerPlugin };

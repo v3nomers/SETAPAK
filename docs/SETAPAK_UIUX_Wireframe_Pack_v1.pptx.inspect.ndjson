@@ -1,0 +1,877 @@
+{"kind":"deck","id":"pr/j8dfhg","name":"Deck"}
+{"kind":"layout","layoutId":"d4c90500-bf11-4efa-8bda-ce2f41d15d4a","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"80cc686d-e67e-4a20-89f4-91b4f786913b","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/sjo75g","slide":1,"title":"★","textShapes":9}
+{"kind":"shape","id":"sh/rqt87qts","slide":1,"bbox":[1010,-150,420,420]}
+{"kind":"shape","id":"sh/sr290vad","slide":1,"bbox":[1090,480,260,260]}
+{"kind":"shape","id":"sh/tsvq90by","slide":1,"bbox":[0,625,1280,95]}
+{"kind":"shape","id":"sh/ilk7ulsb","slide":1,"bbox":[875,398,47.6,30.6]}
+{"kind":"shape","id":"sh/jmt83qtw","slide":1,"bbox":[932.8,367.4,47.6,30.6]}
+{"kind":"shape","id":"sh/4n29wva1","slide":1,"bbox":[990.6,336.8,47.6,30.6]}
+{"kind":"textbox","id":"sh/5obq5gbm","slide":1,"text":"★","textPreview":"★","textChars":1,"textLines":1,"bbox":[1053.5,275.6,57.8,57.8]}
+{"kind":"textbox","id":"sh/2h4r65sf","slide":1,"text":"GOLDEN BLUEPRINT → PROTOTYPE","textPreview":"GOLDEN BLUEPRINT → PROTOTYPE","textChars":28,"textLines":1,"bbox":[72,70,510,28]}
+{"kind":"textbox","id":"sh/3id8fa90","slide":1,"text":"SETAPAK","textPreview":"SETAPAK","textChars":7,"textLines":1,"bbox":[72,136,620,84]}
+{"kind":"textbox","id":"sh/vq5grap0","slide":1,"text":"UI/UX Wireframe Pack v1","textPreview":"UI/UX Wireframe Pack v1","textChars":23,"textLines":1,"bbox":[72,224,620,56]}
+{"kind":"textbox","id":"sh/upwfy58v","slide":1,"text":"Belajar Bertahap, Tumbuh Hebat","textPreview":"Belajar Bertahap, Tumbuh Hebat","textChars":30,"textLines":1,"bbox":[72,316,520,38]}
+{"kind":"textbox","id":"sh/hs7ytk76","slide":1,"text":"Acuan visual untuk MVP usia 4–5 tahun\n13 layar inti • 4 misi pertama • siap diprototipekan","textPreview":"Acuan visual untuk MVP usia 4–5 tahun | 13 layar inti • 4 misi pertama • siap diprototipekan","textChars":90,"textLines":2,"bbox":[72,374,560,76]}
+{"kind":"shape","id":"sh/gryh0fql","slide":1,"bbox":[72,504,164,36]}
+{"kind":"textbox","id":"sh/3upgvupc","slide":1,"text":"MVP USIA 4–5","textPreview":"MVP USIA 4–5","textChars":12,"textLines":1,"bbox":[80,504,148,36]}
+{"kind":"shape","id":"sh/itgz2p8r","slide":1,"bbox":[248,504,164,36]}
+{"kind":"textbox","id":"sh/5w7yx47i","slide":1,"text":"26 JULI 2026","textPreview":"26 JULI 2026","textChars":12,"textLines":1,"bbox":[256,504,148,36]}
+{"kind":"textbox","id":"sh/4vyh4zqx","slide":1,"text":"DIRECTION DECK • EDITABLE POWERPOINT","textPreview":"DIRECTION DECK • EDITABLE POWERPOINT","textChars":36,"textLines":1,"bbox":[72,663,480,18]}
+{"kind":"notes","id":"nt/sjo75g","slide":1,"text":"Deck ini mengubah Golden Blueprint menjadi arahan visual yang dapat langsung diprototipekan."}
+{"kind":"slide","id":"sl/lbcc9e","slide":2,"title":"FONDASI PENGALAMAN","textShapes":17}
+{"kind":"textbox","id":"sh/or6l8fe1","slide":2,"text":"FONDASI PENGALAMAN","textPreview":"FONDASI PENGALAMAN","textChars":18,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/nqx4zaxg","slide":2,"text":"Pengalaman anak harus singkat, aman, dan memberi rasa berhasil","textPreview":"Pengalaman anak harus singkat, aman, dan memberi rasa berhasil","textChars":62,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/mpo365wv","slide":2,"text":"Empat prinsip ini menjadi filter bagi setiap layar dan interaksi.","textPreview":"Empat prinsip ini menjadi filter bagi setiap layar dan interaksi.","textChars":65,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/1ofmx0fa","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/0nml4ve5","slide":2,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/zmd4vqxk","slide":2,"bbox":[64,238,250,340]}
+{"kind":"shape","id":"sh/el432lwz","slide":2,"bbox":[88,264,52,52]}
+{"kind":"textbox","id":"sh/lkzm9kvu","slide":2,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[88,265,52,51]}
+{"kind":"textbox","id":"sh/kjq5gze9","slide":2,"text":"Satu fokus","textPreview":"Satu fokus","textChars":10,"textLines":1,"bbox":[88,342,202,56]}
+{"kind":"textbox","id":"sh/6dczyd87","slide":2,"text":"Satu layar, satu tujuan, satu tombol utama.","textPreview":"Satu layar, satu tujuan, satu tombol utama.","textChars":43,"textLines":1,"bbox":[88,420,202,100]}
+{"kind":"shape","id":"sh/rel07i9s","slide":2,"bbox":[88,540,72,6]}
+{"kind":"shape","id":"sh/szeh0nqd","slide":2,"bbox":[354,238,250,340]}
+{"kind":"shape","id":"sh/t0ni9sri","slide":2,"bbox":[378,264,52,52]}
+{"kind":"textbox","id":"sh/i9czud8v","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[378,265,52,51]}
+{"kind":"textbox","id":"sh/jalg3i9g","slide":2,"text":"Belajar aktif","textPreview":"Belajar aktif","textChars":13,"textLines":1,"bbox":[378,342,202,56]}
+{"kind":"textbox","id":"sh/4buhwnq1","slide":2,"text":"Layar memicu bicara, bergerak, dan mengamati dunia nyata.","textPreview":"Layar memicu bicara, bergerak, dan mengamati dunia nyata.","textChars":57,"textLines":1,"bbox":[378,420,202,100]}
+{"kind":"shape","id":"sh/5c3y5srm","slide":2,"bbox":[378,540,72,6]}
+{"kind":"shape","id":"sh/25wz6x8f","slide":2,"bbox":[644,238,250,340]}
+{"kind":"shape","id":"sh/n650f2p0","slide":2,"bbox":[668,264,52,52]}
+{"kind":"textbox","id":"sh/zahw7upc","slide":2,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[668,265,52,51]}
+{"kind":"textbox","id":"sh/y98vypor","slide":2,"text":"Selalu terbantu","textPreview":"Selalu terbantu","textChars":15,"textLines":1,"bbox":[668,342,202,56]}
+{"kind":"textbox","id":"sh/lcze947i","slide":2,"text":"Audio, contoh ulang, dan bantuan orang tua hadir saat dibutuhkan.","textPreview":"Audio, contoh ulang, dan bantuan orang tua hadir saat dibutuhkan.","textChars":65,"textLines":1,"bbox":[668,420,202,100]}
+{"kind":"shape","id":"sh/kbqx0z6x","slide":2,"bbox":[668,540,72,6]}
+{"kind":"shape","id":"sh/7ehwbep8","slide":2,"bbox":[934,238,250,340]}
+{"kind":"shape","id":"sh/md8f29on","slide":2,"bbox":[958,264,52,52]}
+{"kind":"textbox","id":"sh/9gjedo7e","slide":2,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[958,265,52,51]}
+{"kind":"textbox","id":"sh/8fqx4j6t","slide":2,"text":"Kemajuan terlihat","textPreview":"Kemajuan terlihat","textChars":17,"textLines":1,"bbox":[958,342,202,56]}
+{"kind":"textbox","id":"sh/vi1wfepk","slide":2,"text":"Anak merasakan capaian; orang tua memahami perkembangan.","textPreview":"Anak merasakan capaian; orang tua memahami perkembangan.","textChars":56,"textLines":1,"bbox":[958,420,202,100]}
+{"kind":"shape","id":"sh/uhsf69oz","slide":2,"bbox":[958,540,72,6]}
+{"kind":"textbox","id":"sh/s7udwjmx","slide":2,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/lbcc9e","slide":2,"text":"Prinsip desain memprioritaskan pengalaman singkat, pendampingan, aktivitas nyata, dan rasa berhasil.\n\n[Sources]\n- https://repositori.kemendikdasmen.go.id/33597/\n- https://www.who.int/publications/i/item/9789241550536\n- https://publications.aap.org/aapnews/news/12960/Policy-addresses-how-to-help-parents-manage-young\n[/Sources]"}
+{"kind":"slide","id":"sl/08aat5","slide":3,"title":"STRUKTUR PENGGUNA","textShapes":13}
+{"kind":"textbox","id":"sh/dsjuls7y","slide":3,"text":"STRUKTUR PENGGUNA","textPreview":"STRUKTUR PENGGUNA","textChars":17,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/qp8badon","slide":3,"text":"Satu aplikasi, dua ruang yang sengaja dipisahkan","textPreview":"Satu aplikasi, dua ruang yang sengaja dipisahkan","textChars":48,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/rqhcjips","slide":3,"text":"Anak mendapat pengalaman sederhana; orang tua memegang kendali dan konteks.","textPreview":"Anak mendapat pengalaman sederhana; orang tua memegang kendali dan konteks.","textChars":75,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/4nqt836h","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/pozuh872","slide":3,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/2l8b6dob","slide":3,"bbox":[64,238,456,340]}
+{"kind":"textbox","id":"sh/3mhcfipw","slide":3,"text":"RUANG ANAK","textPreview":"RUANG ANAK","textChars":10,"textLines":1,"bbox":[86,256,412,20]}
+{"kind":"textbox","id":"sh/8jadk76l","slide":3,"text":"Main → dengar → lakukan","textPreview":"Main → dengar → lakukan","textChars":23,"textLines":1,"bbox":[86,288,412,50]}
+{"kind":"textbox","id":"sh/9k3utc76","slide":3,"text":"• Pilih misi dari peta\n• Ikuti instruksi audio\n• Dapatkan bantuan tanpa rasa gagal\n• Rayakan progres kecil","textPreview":"• Pilih misi dari peta | • Ikuti instruksi audio | • Dapatkan bantuan tanpa rasa gagal | • Rayakan progres kecil","textChars":106,"textLines":4,"bbox":[86,346,412,214]}
+{"kind":"shape","id":"sh/l0fed87u","slide":3,"bbox":[760,238,456,340]}
+{"kind":"textbox","id":"sh/kzmx4369","slide":3,"text":"RUANG ORANG TUA","textPreview":"RUANG ORANG TUA","textChars":15,"textLines":1,"bbox":[782,256,412,20]}
+{"kind":"textbox","id":"sh/zedwbipo","slide":3,"text":"Atur → pantau → dampingi","textPreview":"Atur → pantau → dampingi","textChars":24,"textLines":1,"bbox":[782,288,412,50]}
+{"kind":"textbox","id":"sh/yd4f2do3","slide":3,"text":"• Buat profil dan persetujuan\n• Buka dashboard dengan PIN\n• Lihat progres dan rekomendasi\n• Kelola privasi serta waktu layar","textPreview":"• Buat profil dan persetujuan | • Buka dashboard dengan PIN | • Lihat progres dan rekomendasi | • Kelola privasi serta waktu layar","textChars":124,"textLines":4,"bbox":[782,346,412,214]}
+{"kind":"shape","id":"sh/xcve987i","slide":3,"bbox":[566,302,148,212]}
+{"kind":"shape","id":"sh/cbmd036d","slide":3,"bbox":[598,330,84,84]}
+{"kind":"textbox","id":"sh/badw7yps","slide":3,"text":"PIN","textPreview":"PIN","textChars":3,"textLines":1,"bbox":[598,331,84,83]}
+{"kind":"textbox","id":"sh/a94vyto7","slide":3,"text":"Gerbang\naman","textPreview":"Gerbang | aman","textChars":12,"textLines":2,"bbox":[586,436,108,54]}
+{"kind":"shape","id":"sh/h8zels72","slide":3,"bbox":[520,408,46,0]}
+{"kind":"shape","id":"sh/w7qxcn6h","slide":3,"bbox":[714,408,46,0]}
+{"kind":"textbox","id":"sh/gbyh8bet","slide":3,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/08aat5","slide":3,"text":"Pemisahan ruang mencegah anak mengubah pengaturan atau melihat informasi orang tua tanpa PIN."}
+{"kind":"slide","id":"sl/qc25t5","slide":4,"title":"ARSITEKTUR INFORMASI","textShapes":18}
+{"kind":"textbox","id":"sh/cr2lsjmh","slide":4,"text":"ARSITEKTUR INFORMASI","textPreview":"ARSITEKTUR INFORMASI","textChars":20,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/bqt4ze5w","slide":4,"text":"Navigasi menjaga anak tetap di jalur belajar","textPreview":"Navigasi menjaga anak tetap di jalur belajar","textChars":44,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/apk3q94r","slide":4,"text":"Tiga jalur utama: masuk, perjalanan anak, dan pendampingan orang tua.","textPreview":"Tiga jalur utama: masuk, perjalanan anak, dan pendampingan orang tua.","textChars":69,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/lwvm583e","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/kvmlw3mt","slide":4,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/zud43yl8","slide":4,"bbox":[64,278,150,70]}
+{"kind":"textbox","id":"sh/ytk3ut4n","slide":4,"text":"S01\nPembuka","textPreview":"S01 | Pembuka","textChars":11,"textLines":2,"bbox":[76,289,126,48]}
+{"kind":"shape","id":"sh/9kvm983a","slide":4,"bbox":[272,278,170,70]}
+{"kind":"textbox","id":"sh/8jm503mp","slide":4,"text":"S02\nMasuk / daftar","textPreview":"S02 | Masuk / daftar","textChars":18,"textLines":2,"bbox":[286,289,142,48]}
+{"kind":"shape","id":"sh/yhore5oz","slide":4,"bbox":[500,278,170,70]}
+{"kind":"textbox","id":"sh/zixs7a5k","slide":4,"text":"S04\nProfil anak","textPreview":"S04 | Profil anak","textChars":15,"textLines":2,"bbox":[514,289,142,48]}
+{"kind":"shape","id":"sh/kj69gf65","slide":4,"bbox":[728,278,170,70]}
+{"kind":"textbox","id":"sh/lkfa9knq","slide":4,"text":"S05\nAsesmen awal","textPreview":"S05 | Asesmen awal","textChars":16,"textLines":2,"bbox":[742,289,142,48]}
+{"kind":"shape","id":"sh/mloripov","slide":4,"bbox":[956,278,196,70]}
+{"kind":"textbox","id":"sh/7mxsba5g","slide":4,"text":"S06\nBeranda anak","textPreview":"S06 | Beranda anak","textChars":16,"textLines":2,"bbox":[970,289,168,48]}
+{"kind":"shape","id":"sh/8nq9kf61","slide":4,"bbox":[214,313,58,0]}
+{"kind":"shape","id":"sh/tozadknm","slide":4,"bbox":[442,313,58,0]}
+{"kind":"shape","id":"sh/2p4r6lor","slide":4,"bbox":[670,313,58,0]}
+{"kind":"shape","id":"sh/nqd8zq5c","slide":4,"bbox":[898,313,58,0]}
+{"kind":"shape","id":"sh/ru9o7ml4","slide":4,"bbox":[760,424,154,70]}
+{"kind":"textbox","id":"sh/qt0neh4j","slide":4,"text":"S07\nPeta SETAPAK","textPreview":"S07 | Peta SETAPAK","textChars":16,"textLines":2,"bbox":[770,435,134,48]}
+{"kind":"shape","id":"sh/dwb69w3a","slide":4,"bbox":[944,424,154,70]}
+{"kind":"textbox","id":"sh/svipgrmp","slide":4,"text":"S08\nAktivitas","textPreview":"S08 | Aktivitas","textChars":13,"textLines":2,"bbox":[954,435,134,48]}
+{"kind":"shape","id":"sh/369o3mls","slide":4,"bbox":[944,532,154,70]}
+{"kind":"textbox","id":"sh/i50nah4n","slide":4,"text":"S09\nMisi nyata","textPreview":"S09 | Misi nyata","textChars":14,"textLines":2,"bbox":[954,543,134,48]}
+{"kind":"shape","id":"sh/5sr65c3y","slide":4,"bbox":[760,532,154,70]}
+{"kind":"textbox","id":"sh/47i5c7md","slide":4,"text":"S10\nHadiah","textPreview":"S10 | Hadiah","textChars":10,"textLines":2,"bbox":[770,543,134,48]}
+{"kind":"shape","id":"sh/n2tof6lc","slide":4,"bbox":[837,348,217,76]}
+{"kind":"shape","id":"sh/21k7m14r","slide":4,"bbox":[914,459,30,0]}
+{"kind":"shape","id":"sh/0vudkzyx","slide":4,"bbox":[1021,494,0,38]}
+{"kind":"shape","id":"sh/lw3ut4fi","slide":4,"bbox":[914,567,30,0]}
+{"kind":"shape","id":"sh/ytcbi9gr","slide":4,"bbox":[64,452,150,70]}
+{"kind":"textbox","id":"sh/zulcrexc","slide":4,"text":"S03\nPIN orang tua","textPreview":"S03 | PIN orang tua","textChars":17,"textLines":2,"bbox":[76,463,126,48]}
+{"kind":"shape","id":"sh/8zedojy9","slide":4,"bbox":[272,424,170,70]}
+{"kind":"textbox","id":"sh/90nuxofe","slide":4,"text":"S11\nDashboard","textPreview":"S11 | Dashboard","textChars":13,"textLines":2,"bbox":[286,435,142,48]}
+{"kind":"shape","id":"sh/mxcvm9g3","slide":4,"bbox":[500,424,170,70]}
+{"kind":"textbox","id":"sh/7ylcvexo","slide":4,"text":"S12\nLaporan mingguan","textPreview":"S12 | Laporan mingguan","textChars":20,"textLines":2,"bbox":[514,435,142,48]}
+{"kind":"shape","id":"sh/wnedsjy5","slide":4,"bbox":[386,532,170,70]}
+{"kind":"textbox","id":"sh/honu1ofq","slide":4,"text":"S13\nPengaturan","textPreview":"S13 | Pengaturan","textChars":14,"textLines":2,"bbox":[400,543,142,48]}
+{"kind":"shape","id":"sh/hwfuhojq","slide":4,"bbox":[214,459,58,28]}
+{"kind":"shape","id":"sh/gv6d8j25","slide":4,"bbox":[442,459,58,0]}
+{"kind":"shape","id":"sh/fuxcfe10","slide":4,"bbox":[357,494,114,38]}
+{"kind":"textbox","id":"sh/u94v69kf","slide":4,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/qc25t5","slide":4,"text":"Arsitektur informasi MVP mencakup 13 layar inti dan memisahkan jalur anak dari jalur orang tua."}
+{"kind":"slide","id":"sl/levrvm","slide":5,"title":"ALUR UTAMA","textShapes":21}
+{"kind":"textbox","id":"sh/gju5wzi1","slide":5,"text":"ALUR UTAMA","textPreview":"ALUR UTAMA","textChars":10,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/filo3u1g","slide":5,"text":"Tujuh langkah membawa keluarga dari masuk hingga refleksi","textPreview":"Tujuh langkah membawa keluarga dari masuk hingga refleksi","textChars":57,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/ehcnup0v","slide":5,"text":"Alur pertama harus dapat diselesaikan tanpa kebingungan dan tanpa jalan buntu.","textPreview":"Alur pertama harus dapat diselesaikan tanpa kebingungan dan tanpa jalan buntu.","textChars":78,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/tw3m14ja","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/svu5szip","slide":5,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/rul4zu14","slide":5,"bbox":[100,386,172,0]}
+{"kind":"shape","id":"sh/6tcnqp0j","slide":5,"bbox":[272,386,172,0]}
+{"kind":"shape","id":"sh/5sjmxkjy","slide":5,"bbox":[444,386,172,0]}
+{"kind":"shape","id":"sh/4ra5ofit","slide":5,"bbox":[616,386,172,0]}
+{"kind":"shape","id":"sh/25kre9cf","slide":5,"bbox":[788,386,172,0]}
+{"kind":"shape","id":"sh/36t87ed0","slide":5,"bbox":[960,386,172,0]}
+{"kind":"shape","id":"sh/4729gjul","slide":5,"bbox":[62,348,76,76]}
+{"kind":"textbox","id":"sh/p8bq9ovq","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[62,348,76,76]}
+{"kind":"textbox","id":"sh/u10ra9w3","slide":5,"text":"Orang tua\nmasuk","textPreview":"Orang tua | masuk","textChars":15,"textLines":2,"bbox":[32,444,136,64]}
+{"kind":"shape","id":"sh/f2983udo","slide":5,"bbox":[234,348,76,76]}
+{"kind":"textbox","id":"sh/g329czu9","slide":5,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[234,348,76,76]}
+{"kind":"textbox","id":"sh/h4bq54vu","slide":5,"text":"Buat\nprofil","textPreview":"Buat | profil","textChars":11,"textLines":2,"bbox":[204,444,136,64]}
+{"kind":"shape","id":"sh/6x076pw7","slide":5,"bbox":[406,348,76,76]}
+{"kind":"textbox","id":"sh/7y98zuds","slide":5,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[406,348,76,76]}
+{"kind":"textbox","id":"sh/b65wrmp8","slide":5,"text":"Asesmen\nringkas","textPreview":"Asesmen | ringkas","textChars":15,"textLines":2,"bbox":[376,444,136,64]}
+{"kind":"shape","id":"sh/a5cfi18n","slide":5,"bbox":[578,348,76,76]}
+{"kind":"textbox","id":"sh/xsnetw7e","slide":5,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[578,348,76,76]}
+{"kind":"textbox","id":"sh/w7exkr6t","slide":5,"text":"Pilih\nmisi","textPreview":"Pilih | misi","textChars":10,"textLines":2,"bbox":[548,444,136,64]}
+{"kind":"shape","id":"sh/ju5wv6p4","slide":5,"bbox":[750,348,76,76]}
+{"kind":"textbox","id":"sh/ytwfm1oz","slide":5,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[750,348,76,76]}
+{"kind":"textbox","id":"sh/lwnexg7a","slide":5,"text":"Aktivitas\nlayar","textPreview":"Aktivitas | layar","textChars":15,"textLines":2,"bbox":[720,444,136,64]}
+{"kind":"shape","id":"sh/kvexob6p","slide":5,"bbox":[922,348,76,76]}
+{"kind":"textbox","id":"sh/zy1wj2p0","slide":5,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[922,348,76,76]}
+{"kind":"textbox","id":"sh/exsvah8f","slide":5,"text":"Misi\ndunia nyata","textPreview":"Misi | dunia nyata","textChars":16,"textLines":2,"bbox":[892,444,136,64]}
+{"kind":"shape","id":"sh/43qtk36d","slide":5,"bbox":[1094,348,76,76]}
+{"kind":"textbox","id":"sh/54zud8ny","slide":5,"text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1094,348,76,76]}
+{"kind":"textbox","id":"sh/ih8bido7","slide":5,"text":"Hadiah &\nrefleksi","textPreview":"Hadiah & | refleksi","textChars":17,"textLines":2,"bbox":[1064,444,136,64]}
+{"kind":"shape","id":"sh/32hcbi5s","slide":5,"bbox":[64,566,1152,76]}
+{"kind":"textbox","id":"sh/gf6tg36h","slide":5,"text":"Momen kunci","textPreview":"Momen kunci","textChars":11,"textLines":1,"bbox":[88,585,150,28]}
+{"kind":"textbox","id":"sh/hgzu98nm","slide":5,"text":"Anak harus merasa “aku bisa” sebelum sesi berakhir; orang tua harus tahu langkah pendampingan berikutnya.","textPreview":"Anak harus merasa “aku bisa” sebelum sesi berakhir; orang tua harus tahu langkah pendampingan berikutnya.","textChars":105,"textLines":1,"bbox":[246,585,924,30]}
+{"kind":"textbox","id":"sh/udobetob","slide":5,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/levrvm","slide":5,"text":"Gunakan alur ini sebagai skenario utama prototype dan usability test."}
+{"kind":"slide","id":"sl/cqlf54","slide":6,"title":"SISTEM VISUAL","textShapes":24}
+{"kind":"textbox","id":"sh/3utw3apk","slide":6,"text":"SISTEM VISUAL","textPreview":"SISTEM VISUAL","textChars":13,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/4v2dcfq5","slide":6,"text":"Warna dan bentuk membuat arah tindakan mudah dikenali","textPreview":"Warna dan bentuk membuat arah tindakan mudah dikenali","textChars":53,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/5wbe5k7q","slide":6,"text":"Visual ramah anak, tetapi tetap tenang dan jelas bagi orang tua.","textPreview":"Visual ramah anak, tetapi tetap tenang dan jelas bagi orang tua.","textChars":64,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/qxkvep8b","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/rytw7upw","slide":6,"bbox":[64,194,58,5]}
+{"kind":"textbox","id":"sh/sj2dgzqh","slide":6,"text":"PALET WARNA","textPreview":"PALET WARNA","textChars":11,"textLines":1,"bbox":[64,238,260,22]}
+{"kind":"shape","id":"sh/dkve9472","slide":6,"bbox":[64,276,128,118]}
+{"kind":"textbox","id":"sh/el4vi987","slide":6,"text":"Navy\nArah & kepercayaan","textPreview":"Navy | Arah & kepercayaan","textChars":23,"textLines":2,"bbox":[76,306,104,64]}
+{"kind":"shape","id":"sh/fmdwbups","slide":6,"bbox":[210,276,128,118]}
+{"kind":"textbox","id":"sh/ja1grmdc","slide":6,"text":"Sky\nTindakan utama","textPreview":"Sky | Tindakan utama","textChars":18,"textLines":2,"bbox":[222,306,104,64]}
+{"kind":"shape","id":"sh/i98fihwr","slide":6,"bbox":[356,276,128,118]}
+{"kind":"textbox","id":"sh/5wjytwv2","slide":6,"text":"Mint\nKemajuan","textPreview":"Mint | Kemajuan","textChars":13,"textLines":2,"bbox":[368,306,104,64]}
+{"kind":"shape","id":"sh/kbaxkreh","slide":6,"bbox":[502,276,128,118]}
+{"kind":"textbox","id":"sh/v6hgn2d0","slide":6,"text":"Gold\nHadiah","textPreview":"Gold | Hadiah","textChars":11,"textLines":2,"bbox":[514,306,104,64]}
+{"kind":"shape","id":"sh/a58fehwf","slide":6,"bbox":[648,276,128,118]}
+{"kind":"textbox","id":"sh/x8zypcv6","slide":6,"text":"Coral\nPerhatian","textPreview":"Coral | Perhatian","textChars":15,"textLines":2,"bbox":[660,306,104,64]}
+{"kind":"shape","id":"sh/w7qxg7el","slide":6,"bbox":[824,238,392,156]}
+{"kind":"textbox","id":"sh/f2lgz6d4","slide":6,"text":"Tipografi","textPreview":"Tipografi","textChars":9,"textLines":1,"bbox":[848,262,150,26]}
+{"kind":"textbox","id":"sh/u1cfq1wz","slide":6,"text":"Judul ramah & tegas","textPreview":"Judul ramah & tegas","textChars":19,"textLines":1,"bbox":[848,302,320,44]}
+{"kind":"textbox","id":"sh/qxwji5g7","slide":6,"text":"Isi singkat, kalimat langsung, bahasa Indonesia sederhana.","textPreview":"Isi singkat, kalimat langsung, bahasa Indonesia sederhana.","textChars":58,"textLines":1,"bbox":[848,352,328,28]}
+{"kind":"shape","id":"sh/ry50raxc","slide":6,"bbox":[64,440,354,176]}
+{"kind":"textbox","id":"sh/cze1kfyx","slide":6,"text":"SPASI & RADIUS","textPreview":"SPASI & RADIUS","textChars":14,"textLines":1,"bbox":[88,464,220,20]}
+{"kind":"shape","id":"sh/d0nitkfi","slide":6,"bbox":[88,510,64,64]}
+{"kind":"textbox","id":"sh/e1gjmpg3","slide":6,"text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[88,528,64,28]}
+{"kind":"shape","id":"sh/zmp0vaxo","slide":6,"bbox":[180,510,64,64]}
+{"kind":"textbox","id":"sh/0ny1ofy9","slide":6,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[180,528,64,28]}
+{"kind":"shape","id":"sh/1o7ixkfu","slide":6,"bbox":[272,510,64,64]}
+{"kind":"textbox","id":"sh/u5czalgz","slide":6,"text":"24","textPreview":"24","textChars":2,"textLines":1,"bbox":[272,528,64,28]}
+{"kind":"shape","id":"sh/fql0jqxk","slide":6,"bbox":[454,440,354,176]}
+{"kind":"textbox","id":"sh/hwbu5s3y","slide":6,"text":"TARGET SENTUH","textPreview":"TARGET SENTUH","textChars":13,"textLines":1,"bbox":[478,464,220,20]}
+{"kind":"shape","id":"sh/wv2dcnmt","slide":6,"bbox":[510,510,210,64]}
+{"kind":"textbox","id":"sh/vutc3il8","slide":6,"text":"LANJUT","textPreview":"LANJUT","textChars":6,"textLines":1,"bbox":[518,511,194,62]}
+{"kind":"textbox","id":"sh/utkvad4n","slide":6,"text":"Besar, tunggal, mudah dijangkau","textPreview":"Besar, tunggal, mudah dijangkau","textChars":31,"textLines":1,"bbox":[478,584,306,20]}
+{"kind":"shape","id":"sh/50vu9s3a","slide":6,"bbox":[844,440,372,176]}
+{"kind":"textbox","id":"sh/4zmdgnmp","slide":6,"text":"SUARA MEREK","textPreview":"SUARA MEREK","textChars":11,"textLines":1,"bbox":[868,464,220,20]}
+{"kind":"textbox","id":"sh/jydc7il4","slide":6,"text":"“Ayo coba lagi.”","textPreview":"“Ayo coba lagi.”","textChars":16,"textLines":1,"bbox":[868,506,300,32]}
+{"kind":"textbox","id":"sh/ix4vex4j","slide":6,"text":"Hangat, tidak menghakimi,\ndan memberi petunjuk konkret.","textPreview":"Hangat, tidak menghakimi, | dan memberi petunjuk konkret.","textChars":55,"textLines":2,"bbox":[868,548,300,52]}
+{"kind":"textbox","id":"sh/l4rux836","slide":6,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/cqlf54","slide":6,"text":"Palet ini mengikuti identitas visual SETAPAK yang disepakati dalam Golden Blueprint."}
+{"kind":"slide","id":"sl/59k0fr","slide":7,"title":"KOMPONEN INTI","textShapes":25}
+{"kind":"textbox","id":"sh/pojyxw76","slide":7,"text":"KOMPONEN INTI","textPreview":"KOMPONEN INTI","textChars":13,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/2lszm1of","slide":7,"text":"Sedikit komponen membuat pengalaman konsisten","textPreview":"Sedikit komponen membuat pengalaman konsisten","textChars":45,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/nm1gv6p0","slide":7,"text":"Setiap komponen punya satu peran yang mudah dipahami anak maupun orang tua.","textPreview":"Setiap komponen punya satu peran yang mudah dipahami anak maupun orang tua.","textChars":75,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/cruhsb6h","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/xs3y1g72","slide":7,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/apszq1or","slide":7,"bbox":[64,242,730,372]}
+{"kind":"textbox","id":"sh/bq1gz6pc","slide":7,"text":"Contoh komponen","textPreview":"Contoh komponen","textChars":15,"textLines":1,"bbox":[90,266,300,30]}
+{"kind":"shape","id":"sh/kfuhwb6t","slide":7,"bbox":[90,320,322,96]}
+{"kind":"shape","id":"sh/lg3y5g7e","slide":7,"bbox":[106,338,56,56]}
+{"kind":"textbox","id":"sh/t8nq1svi","slide":7,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[106,339,56,55]}
+{"kind":"textbox","id":"sh/s7ep8nex","slide":7,"text":"Cari yang Sama","textPreview":"Cari yang Sama","textChars":14,"textLines":1,"bbox":[176,337,220,24]}
+{"kind":"textbox","id":"sh/7658zidc","slide":7,"text":"3–4 menit • Visual","textPreview":"3–4 menit • Visual","textChars":18,"textLines":1,"bbox":[176,366,220,32]}
+{"kind":"shape","id":"sh/65w76xwr","slide":7,"bbox":[440,320,322,96]}
+{"kind":"shape","id":"sh/hcnq5cve","slide":7,"bbox":[456,338,56,56]}
+{"kind":"textbox","id":"sh/gbepc7e9","slide":7,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[456,339,56,55]}
+{"kind":"textbox","id":"sh/fa5832do","slide":7,"text":"Cerita Pendek","textPreview":"Cerita Pendek","textChars":13,"textLines":1,"bbox":[526,337,220,24]}
+{"kind":"textbox","id":"sh/u9w7axw3","slide":7,"text":"4–5 menit • Bahasa","textPreview":"4–5 menit • Bahasa","textChars":18,"textLines":1,"bbox":[526,366,220,32]}
+{"kind":"shape","id":"sh/xg36t8va","slide":7,"bbox":[90,446,224,58]}
+{"kind":"textbox","id":"sh/wfup03ep","slide":7,"text":"MULAI MISI","textPreview":"MULAI MISI","textChars":10,"textLines":1,"bbox":[98,447,208,56]}
+{"kind":"shape","id":"sh/8vyhw7qx","slide":7,"bbox":[332,446,224,58]}
+{"kind":"textbox","id":"sh/9wry5c7i","slide":7,"text":"MINTA BANTUAN","textPreview":"MINTA BANTUAN","textChars":13,"textLines":1,"bbox":[340,447,208,56]}
+{"kind":"shape","id":"sh/m9gzux8r","slide":7,"bbox":[586,446,58,58]}
+{"kind":"textbox","id":"sh/nupg32pc","slide":7,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[586,447,58,57]}
+{"kind":"shape","id":"sh/wzih0rqt","slide":7,"bbox":[90,552,322,10]}
+{"kind":"shape","id":"sh/x0ry9c7e","slide":7,"bbox":[90,552,206.08,10]}
+{"kind":"shape","id":"sh/ax0zyh83","slide":7,"bbox":[440,540,238,36]}
+{"kind":"textbox","id":"sh/vy9g7mpo","slide":7,"text":"SEDANG BERKEMBANG","textPreview":"SEDANG BERKEMBANG","textChars":17,"textLines":1,"bbox":[448,540,222,36]}
+{"kind":"shape","id":"sh/k3ih4rq5","slide":7,"bbox":[836,242,380,372]}
+{"kind":"textbox","id":"sh/54bidw7q","slide":7,"text":"Aturan penggunaan","textPreview":"Aturan penggunaan","textChars":17,"textLines":1,"bbox":[866,272,320,34]}
+{"kind":"shape","id":"sh/fydk3q9s","slide":7,"bbox":[866,338,30,30]}
+{"kind":"textbox","id":"sh/ux4juls7","slide":7,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[866,339,30,29]}
+{"kind":"textbox","id":"sh/hkv250ry","slide":7,"text":"Satu tombol utama per keadaan","textPreview":"Satu tombol utama per keadaan","textChars":29,"textLines":1,"bbox":[910,338,270,34]}
+{"kind":"shape","id":"sh/gjm1wvad","slide":7,"bbox":[866,396,30,30]}
+{"kind":"textbox","id":"sh/7utkzq9w","slide":7,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[866,397,30,29]}
+{"kind":"textbox","id":"sh/6tkjqlsb","slide":7,"text":"Bantuan selalu terlihat","textPreview":"Bantuan selalu terlihat","textChars":23,"textLines":1,"bbox":[910,396,270,34]}
+{"kind":"shape","id":"sh/twv21grm","slide":7,"bbox":[866,454,30,30]}
+{"kind":"textbox","id":"sh/sv21sba1","slide":7,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[866,455,30,29]}
+{"kind":"textbox","id":"sh/bqxkba90","slide":7,"text":"Progres tidak memakai nilai merah","textPreview":"Progres tidak memakai nilai merah","textChars":33,"textLines":1,"bbox":[910,454,270,34]}
+{"kind":"shape","id":"sh/qpoj25sf","slide":7,"bbox":[866,512,30,30]}
+{"kind":"textbox","id":"sh/yx4nq9oj","slide":7,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[866,513,30,29]}
+{"kind":"textbox","id":"sh/zydoze54","slide":7,"text":"PIN melindungi ruang orang tua","textPreview":"PIN melindungi ruang orang tua","textChars":30,"textLines":1,"bbox":[910,512,270,34]}
+{"kind":"textbox","id":"sh/kzm5sj6p","slide":7,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/59k0fr","slide":7,"text":"Komponen dirancang reusable untuk mempercepat pembuatan prototype dan implementasi."}
+{"kind":"slide","id":"sl/7yr6vc","slide":8,"title":"LAYAR S01","textShapes":20}
+{"kind":"textbox","id":"sh/72pwjap8","slide":8,"text":"LAYAR S01","textPreview":"LAYAR S01","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/s3yxcf6t","slide":8,"text":"Pembuka langsung mengenalkan rasa SETAPAK","textPreview":"Pembuka langsung mengenalkan rasa SETAPAK","textChars":41,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/t47elk7e","slide":8,"text":"Tidak ada pilihan rumit; satu tindakan membawa orang tua masuk.","textPreview":"Tidak ada pilihan rumit; satu tindakan membawa orang tua masuk.","textChars":63,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/u50fepoz","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/f69wnup4","slide":8,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/g7ixgz6p","slide":8,"bbox":[770,218,300,440]}
+{"kind":"shape","id":"sh/hsrep47a","slide":8,"bbox":[780,228,280,420]}
+{"kind":"shape","id":"sh/2t0fipov","slide":8,"bbox":[888,224,64,8]}
+{"kind":"textbox","id":"sh/3u9wrupg","slide":8,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[792,235,48,15]}
+{"kind":"textbox","id":"sh/r6x43ix4","slide":8,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1012,233,36,15]}
+{"kind":"shape","id":"sh/65o3adgj","slide":8,"bbox":[848,366,23.8,15.3]}
+{"kind":"shape","id":"sh/t8fm58fa","slide":8,"bbox":[876.9,350.7,23.8,15.3]}
+{"kind":"shape","id":"sh/s76lc3yp","slide":8,"bbox":[905.8,335.4,23.8,15.3]}
+{"kind":"textbox","id":"sh/j2d4zyx8","slide":8,"text":"★","textPreview":"★","textChars":1,"textLines":1,"bbox":[937.25,304.8,28.9,28.9]}
+{"kind":"textbox","id":"sh/ih436tgn","slide":8,"text":"SETAPAK","textPreview":"SETAPAK","textChars":7,"textLines":1,"bbox":[828,438,184,44]}
+{"kind":"textbox","id":"sh/54vm18fy","slide":8,"text":"Belajar Bertahap,\nTumbuh Hebat","textPreview":"Belajar Bertahap, | Tumbuh Hebat","textChars":30,"textLines":2,"bbox":[822,492,194,58]}
+{"kind":"shape","id":"sh/43ml83yd","slide":8,"bbox":[820,578,200,52]}
+{"kind":"textbox","id":"sh/3yh4b2xc","slide":8,"text":"MULAI","textPreview":"MULAI","textChars":5,"textLines":1,"bbox":[828,579,184,50]}
+{"kind":"shape","id":"sh/2d83ixwr","slide":8,"bbox":[64,266,30,30]}
+{"kind":"textbox","id":"sh/yts7a1gz","slide":8,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,267,30,29]}
+{"kind":"textbox","id":"sh/zu1o36hk","slide":8,"text":"Janji produk","textPreview":"Janji produk","textChars":12,"textLines":1,"bbox":[106,265,428,25]}
+{"kind":"textbox","id":"sh/0vapcry5","slide":8,"text":"Nama dan tagline muncul sebagai orientasi awal.","textPreview":"Nama dan tagline muncul sebagai orientasi awal.","textChars":47,"textLines":1,"bbox":[106,292,428,50]}
+{"kind":"shape","id":"sh/lw365wzq","slide":8,"bbox":[64,370,30,30]}
+{"kind":"textbox","id":"sh/mxc7e1gv","slide":8,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,371,30,29]}
+{"kind":"textbox","id":"sh/7ylo76hg","slide":8,"text":"Satu jalan masuk","textPreview":"Satu jalan masuk","textChars":16,"textLines":1,"bbox":[106,369,428,25]}
+{"kind":"textbox","id":"sh/8zupgby1","slide":8,"text":"Tombol utama besar; tidak ada keputusan tambahan.","textPreview":"Tombol utama besar; tidak ada keputusan tambahan.","textChars":49,"textLines":1,"bbox":[106,396,428,50]}
+{"kind":"shape","id":"sh/90369gzm","slide":8,"bbox":[64,474,30,30]}
+{"kind":"textbox","id":"sh/218n2h0r","slide":8,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,475,30,29]}
+{"kind":"textbox","id":"sh/32hov2hc","slide":8,"text":"Rasa tenang","textPreview":"Rasa tenang","textChars":11,"textLines":1,"bbox":[106,473,428,25]}
+{"kind":"textbox","id":"sh/5w7ahkju","slide":8,"text":"Animasi ringan boleh hadir, tanpa suara otomatis.","textPreview":"Animasi ringan boleh hadir, tanpa suara otomatis.","textChars":49,"textLines":1,"bbox":[106,500,428,50]}
+{"kind":"textbox","id":"sh/4vy98fi9","slide":8,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/7yr6vc","slide":8,"text":"S01 adalah splash/intro. Durasi pendek dan tidak memutar suara otomatis."}
+{"kind":"slide","id":"sl/434a53","slide":9,"title":"LAYAR S02","textShapes":23}
+{"kind":"textbox","id":"sh/8nmd4zex","slide":9,"text":"LAYAR S02","textPreview":"LAYAR S02","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/7mdwbuxs","slide":9,"text":"Masuk dan persetujuan dibingkai sebagai langkah orang tua","textPreview":"Masuk dan persetujuan dibingkai sebagai langkah orang tua","textChars":57,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/mlkv2pw7","slide":9,"text":"Bahasa menjelaskan tujuan data sebelum persetujuan diberikan.","textPreview":"Bahasa menjelaskan tujuan data sebelum persetujuan diberikan.","textChars":61,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/hcve14vu","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/wrmd8ze9","slide":9,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/vqdwzuxo","slide":9,"bbox":[760,216,320,446]}
+{"kind":"shape","id":"sh/up4v6pw3","slide":9,"bbox":[770,226,300,426]}
+{"kind":"shape","id":"sh/5gfe54vq","slide":9,"bbox":[888,222,64,8]}
+{"kind":"textbox","id":"sh/4f6xcje5","slide":9,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[782,233,48,15]}
+{"kind":"textbox","id":"sh/axwfypgf","slide":9,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1022,231,36,15]}
+{"kind":"shape","id":"sh/vy5g7ux0","slide":9,"bbox":[782,253,24,28]}
+{"kind":"textbox","id":"sh/wzex0zyl","slide":9,"text":"Akun orang tua","textPreview":"Akun orang tua","textChars":14,"textLines":1,"bbox":[784,256,272,26]}
+{"kind":"textbox","id":"sh/h0ny94f6","slide":9,"text":"Selamat datang","textPreview":"Selamat datang","textChars":14,"textLines":1,"bbox":[798,308,244,36]}
+{"kind":"textbox","id":"sh/i1gf29gb","slide":9,"text":"Simpan progres dan dampingi\nperjalanan belajar anak.","textPreview":"Simpan progres dan dampingi | perjalanan belajar anak.","textChars":52,"textLines":2,"bbox":[798,350,244,46]}
+{"kind":"shape","id":"sh/jmpgbuxw","slide":9,"bbox":[796,422,248,48]}
+{"kind":"textbox","id":"sh/4nyx4zyh","slide":9,"text":"Email orang tua","textPreview":"Email orang tua","textChars":15,"textLines":1,"bbox":[812,436,216,20]}
+{"kind":"shape","id":"sh/5o7yd4f2","slide":9,"bbox":[796,484,248,48]}
+{"kind":"textbox","id":"sh/y5cfq5g7","slide":9,"text":"Kata sandi","textPreview":"Kata sandi","textChars":10,"textLines":1,"bbox":[812,498,216,20]}
+{"kind":"shape","id":"sh/zqlwzahs","slide":9,"bbox":[800,548,18,18]}
+{"kind":"textbox","id":"sh/3a1c76xk","slide":9,"text":"Saya memahami data digunakan untuk\nmenyimpan profil dan progres belajar.","textPreview":"Saya memahami data digunakan untuk | menyimpan profil dan progres belajar.","textChars":72,"textLines":2,"bbox":[828,544,216,42]}
+{"kind":"shape","id":"sh/298by1wz","slide":9,"bbox":[796,604,248,48]}
+{"kind":"textbox","id":"sh/pwju9gvq","slide":9,"text":"LANJUT","textPreview":"LANJUT","textChars":6,"textLines":1,"bbox":[804,605,232,46]}
+{"kind":"shape","id":"sh/obad0be5","slide":9,"bbox":[64,268,30,30]}
+{"kind":"textbox","id":"sh/f6hc36xo","slide":9,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,269,30,29]}
+{"kind":"textbox","id":"sh/e58bu1w3","slide":9,"text":"Konteks sebelum form","textPreview":"Konteks sebelum form","textChars":20,"textLines":1,"bbox":[106,267,438,25]}
+{"kind":"textbox","id":"sh/18zu5wfe","slide":9,"text":"Orang tua memahami manfaat akun terlebih dahulu.","textPreview":"Orang tua memahami manfaat akun terlebih dahulu.","textChars":48,"textLines":1,"bbox":[106,294,438,50]}
+{"kind":"shape","id":"sh/g7qtwret","slide":9,"bbox":[64,382,30,30]}
+{"kind":"textbox","id":"sh/z2lcfqds","slide":9,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,383,30,29]}
+{"kind":"textbox","id":"sh/y1sv6lw7","slide":9,"text":"Persetujuan eksplisit","textPreview":"Persetujuan eksplisit","textChars":21,"textLines":1,"bbox":[106,381,438,25]}
+{"kind":"textbox","id":"sh/w7m90nup","slide":9,"text":"Jelaskan data minimum, tujuan, dan kendali pengguna.","textPreview":"Jelaskan data minimum, tujuan, dan kendali pengguna.","textChars":52,"textLines":1,"bbox":[106,408,438,50]}
+{"kind":"shape","id":"sh/h8va9sva","slide":9,"bbox":[64,496,30,30]}
+{"kind":"textbox","id":"sh/ul4rydcj","slide":9,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,497,30,29]}
+{"kind":"textbox","id":"sh/v6d87id4","slide":9,"text":"Jalur pemulihan","textPreview":"Jalur pemulihan","textChars":15,"textLines":1,"bbox":[106,495,438,25]}
+{"kind":"textbox","id":"sh/4b694nul","slide":9,"text":"Lupa kata sandi dan bantuan tersedia di bawah layar.","textPreview":"Lupa kata sandi dan bantuan tersedia di bawah layar.","textChars":52,"textLines":1,"bbox":[106,522,438,50]}
+{"kind":"textbox","id":"sh/5cfadsb6","slide":9,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/434a53","slide":9,"text":"Persetujuan harus eksplisit dan menggunakan bahasa yang mudah dipahami orang tua."}
+{"kind":"slide","id":"sl/60adhc","slide":10,"title":"LAYAR S03–S04","textShapes":31}
+{"kind":"textbox","id":"sh/o3e9sfi9","slide":10,"text":"LAYAR S03–S04","textPreview":"LAYAR S03–S04","textChars":13,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/n2lsju1o","slide":10,"text":"PIN melindungi ruang orang tua; profil tetap cepat dibuat","textPreview":"PIN melindungi ruang orang tua; profil tetap cepat dibuat","textChars":57,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/m1crqp03","slide":10,"text":"Dua layar ini menandai pemisahan yang jelas antara kendali orang tua dan pengalaman anak.","textPreview":"Dua layar ini menandai pemisahan yang jelas antara kendali orang tua dan pengalaman anak.","textChars":89,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/xsnap4jq","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/wre9wzi5","slide":10,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/vq5snu10","slide":10,"bbox":[120,228,286,430]}
+{"kind":"shape","id":"sh/a5wrup0f","slide":10,"bbox":[130,238,266,410]}
+{"kind":"shape","id":"sh/dw3ad0jm","slide":10,"bbox":[231,234,64,8]}
+{"kind":"textbox","id":"sh/cva9kv21","slide":10,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[142,245,48,15]}
+{"kind":"textbox","id":"sh/q9836pw3","slide":10,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[348,243,36,15]}
+{"kind":"shape","id":"sh/bahkzuxo","slide":10,"bbox":[142,265,24,28]}
+{"kind":"textbox","id":"sh/cbal8ze9","slide":10,"text":"Ruang orang tua","textPreview":"Ruang orang tua","textChars":15,"textLines":1,"bbox":[144,268,238,26]}
+{"kind":"shape","id":"sh/dcj214fu","slide":10,"bbox":[212,326,102,102]}
+{"kind":"textbox","id":"sh/yds3a9wf","slide":10,"text":"PIN","textPreview":"PIN","textChars":3,"textLines":1,"bbox":[212,327,102,101]}
+{"kind":"textbox","id":"sh/ze1k3ex0","slide":10,"text":"Masukkan PIN","textPreview":"Masukkan PIN","textChars":12,"textLines":1,"bbox":[164,448,198,34]}
+{"kind":"textbox","id":"sh/0falcjel","slide":10,"text":"Agar pengaturan tetap aman","textPreview":"Agar pengaturan tetap aman","textChars":26,"textLines":1,"bbox":[164,490,198,24]}
+{"kind":"shape","id":"sh/lgj25ofq","slide":10,"bbox":[194,546,16,16]}
+{"kind":"shape","id":"sh/mhs3etwb","slide":10,"bbox":[232,546,16,16]}
+{"kind":"shape","id":"sh/nil47exw","slide":10,"bbox":[270,546,16,16]}
+{"kind":"shape","id":"sh/j6lkvyt4","slide":10,"bbox":[308,546,16,16]}
+{"kind":"shape","id":"sh/ilcj2tcj","slide":10,"bbox":[512,228,286,430]}
+{"kind":"shape","id":"sh/5832xoba","slide":10,"bbox":[522,238,266,410]}
+{"kind":"shape","id":"sh/k7u14jup","slide":10,"bbox":[623,234,64,8]}
+{"kind":"textbox","id":"sh/vilkrets","slide":10,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[534,245,48,15]}
+{"kind":"textbox","id":"sh/ahsjy9cn","slide":10,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[740,243,36,15]}
+{"kind":"textbox","id":"sh/xk32toby","slide":10,"text":"‹","textPreview":"‹","textChars":1,"textLines":1,"bbox":[534,265,24,28]}
+{"kind":"textbox","id":"sh/wju10jud","slide":10,"text":"Profil anak","textPreview":"Profil anak","textChars":11,"textLines":1,"bbox":[560,268,188,26]}
+{"kind":"shape","id":"sh/ne1knedw","slide":10,"bbox":[608,312,84,84]}
+{"kind":"textbox","id":"sh/mdsju9cb","slide":10,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[608,315,84,78]}
+{"kind":"shape","id":"sh/cjqh4va9","slide":10,"bbox":[546,416,218,46]}
+{"kind":"textbox","id":"sh/dkzyx0ru","slide":10,"text":"Nama panggilan","textPreview":"Nama panggilan","textChars":14,"textLines":1,"bbox":[562,429,186,18]}
+{"kind":"textbox","id":"sh/qhoz25s3","slide":10,"text":"Usia","textPreview":"Usia","textChars":4,"textLines":1,"bbox":[548,484,90,22]}
+{"kind":"shape","id":"sh/bihgva9o","slide":10,"bbox":[546,516,54,42]}
+{"kind":"textbox","id":"sh/0nqh8fa5","slide":10,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[554,516,38,42]}
+{"kind":"shape","id":"sh/lozi1krq","slide":10,"bbox":[616,516,54,42]}
+{"kind":"textbox","id":"sh/yl8z65sf","slide":10,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[624,516,38,42]}
+{"kind":"shape","id":"sh/zmhgza9k","slide":10,"bbox":[686,516,54,42]}
+{"kind":"textbox","id":"sh/gr6hwba1","slide":10,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[694,516,38,42]}
+{"kind":"shape","id":"sh/1sfypgbm","slide":10,"bbox":[546,590,218,48]}
+{"kind":"textbox","id":"sh/98rq5gbq","slide":10,"text":"SIMPAN PROFIL","textPreview":"SIMPAN PROFIL","textChars":13,"textLines":1,"bbox":[554,591,202,46]}
+{"kind":"shape","id":"sh/8ni9wba5","slide":10,"bbox":[864,268,352,322]}
+{"kind":"textbox","id":"sh/7mp83qt0","slide":10,"text":"Keputusan desain","textPreview":"Keputusan desain","textChars":16,"textLines":1,"bbox":[892,296,292,30]}
+{"kind":"shape","id":"sh/mlgrulsf","slide":10,"bbox":[892,350,28,28]}
+{"kind":"textbox","id":"sh/lk7q1gbu","slide":10,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[892,351,28,27]}
+{"kind":"textbox","id":"sh/kjypsba9","slide":10,"text":"PIN 4 digit, bukan sandi akun","textPreview":"PIN 4 digit, bukan sandi akun","textChars":29,"textLines":1,"bbox":[934,350,242,34]}
+{"kind":"shape","id":"sh/zip8z6to","slide":10,"bbox":[892,404,28,28]}
+{"kind":"textbox","id":"sh/yhg7q1s3","slide":10,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[892,405,28,27]}
+{"kind":"textbox","id":"sh/xg7qxwbi","slide":10,"text":"Profil memakai nama panggilan","textPreview":"Profil memakai nama panggilan","textChars":29,"textLines":1,"bbox":[934,404,242,34]}
+{"kind":"shape","id":"sh/cfyporad","slide":10,"bbox":[892,458,28,28]}
+{"kind":"textbox","id":"sh/2lcnyx8v","slide":10,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[892,459,28,27]}
+{"kind":"textbox","id":"sh/nmlor29g","slide":10,"text":"Usia dipilih, bukan tanggal lahir","textPreview":"Usia dipilih, bukan tanggal lahir","textChars":33,"textLines":1,"bbox":[934,458,242,34]}
+{"kind":"shape","id":"sh/onu507q1","slide":10,"bbox":[892,512,28,28]}
+{"kind":"textbox","id":"sh/pon6tcrm","slide":10,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[892,513,28,27]}
+{"kind":"textbox","id":"sh/excnux8z","slide":10,"text":"Avatar opsional dan non-foto","textPreview":"Avatar opsional dan non-foto","textChars":28,"textLines":1,"bbox":[934,512,242,34]}
+{"kind":"textbox","id":"sh/filon29k","slide":10,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/60adhc","slide":10,"text":"Data profil anak diminimalkan: nama panggilan, rentang usia, dan avatar non-foto."}
+{"kind":"slide","id":"sl/zpo9e8","slide":11,"title":"LAYAR S05","textShapes":23}
+{"kind":"textbox","id":"sh/fe9cje90","slide":11,"text":"LAYAR S05","textPreview":"LAYAR S05","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/0fitczal","slide":11,"text":"Asesmen awal terasa seperti permainan singkat","textPreview":"Asesmen awal terasa seperti permainan singkat","textChars":45,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/1grul4rq","slide":11,"text":"Hasil memetakan titik mulai; bukan memberi label atau nilai pada anak.","textPreview":"Hasil memetakan titik mulai; bukan memberi label atau nilai pada anak.","textChars":70,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/2h0be9sb","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/ni9cne9w","slide":11,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/ojitgjah","slide":11,"bbox":[790,218,292,440]}
+{"kind":"shape","id":"sh/pkbupor2","slide":11,"bbox":[800,228,272,420]}
+{"kind":"shape","id":"sh/ilgb2ps7","slide":11,"bbox":[904,224,64,8]}
+{"kind":"textbox","id":"sh/3mpcbu9s","slide":11,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[812,235,48,15]}
+{"kind":"textbox","id":"sh/b6dwzat8","slide":11,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1024,233,36,15]}
+{"kind":"shape","id":"sh/q54vq5cn","slide":11,"bbox":[812,255,24,28]}
+{"kind":"textbox","id":"sh/d8ve1kby","slide":11,"text":"Yuk, coba!","textPreview":"Yuk, coba!","textChars":10,"textLines":1,"bbox":[814,258,244,26]}
+{"kind":"shape","id":"sh/c7mdsfut","slide":11,"bbox":[1030,255,28,28]}
+{"kind":"textbox","id":"sh/3idwvqtw","slide":11,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[1030,256,28,27]}
+{"kind":"shape","id":"sh/2hkvmlcb","slide":11,"bbox":[820,302,82,28]}
+{"kind":"textbox","id":"sh/pkvex0b2","slide":11,"text":"1 DARI 4","textPreview":"1 DARI 4","textChars":8,"textLines":1,"bbox":[828,302,66,28]}
+{"kind":"textbox","id":"sh/ojmdovuh","slide":11,"text":"Mana yang sama?","textPreview":"Mana yang sama?","textChars":15,"textLines":1,"bbox":[828,346,216,38]}
+{"kind":"shape","id":"sh/fetwrqt0","slide":11,"bbox":[838,418,76,76]}
+{"kind":"textbox","id":"sh/edkvilcf","slide":11,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[838,419,76,75]}
+{"kind":"shape","id":"sh/i90fulw7","slide":11,"bbox":[932,418,76,76]}
+{"kind":"textbox","id":"sh/ja9w3qxs","slide":11,"text":"B","textPreview":"B","textChars":1,"textLines":1,"bbox":[932,419,76,75]}
+{"kind":"shape","id":"sh/4b2xwved","slide":11,"bbox":[885,514,76,76]}
+{"kind":"textbox","id":"sh/5cbe5gvy","slide":11,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[885,515,76,75]}
+{"kind":"shape","id":"sh/6dkfylwj","slide":11,"bbox":[834,616,204,10]}
+{"kind":"shape","id":"sh/retw7qd4","slide":11,"bbox":[834,616,51,10]}
+{"kind":"shape","id":"sh/sf2x0ve9","slide":11,"bbox":[64,260,30,30]}
+{"kind":"textbox","id":"sh/tgby90vu","slide":11,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,261,30,29]}
+{"kind":"textbox","id":"sh/ehkf25wf","slide":11,"text":"Empat micro-task","textPreview":"Empat micro-task","textChars":16,"textLines":1,"bbox":[106,259,468,25]}
+{"kind":"textbox","id":"sh/fidgbad0","slide":11,"text":"Visual, motorik, bahasa reseptif, dan bunyi awal.","textPreview":"Visual, motorik, bahasa reseptif, dan bunyi awal.","textChars":49,"textLines":1,"bbox":[106,286,468,50]}
+{"kind":"shape","id":"sh/pcfi14f2","slide":11,"bbox":[64,374,30,30]}
+{"kind":"textbox","id":"sh/ob6h8zyh","slide":11,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,375,30,29]}
+{"kind":"textbox","id":"sh/3ax0zuxc","slide":11,"text":"Tanpa skor","textPreview":"Tanpa skor","textChars":10,"textLines":1,"bbox":[106,373,468,25]}
+{"kind":"textbox","id":"sh/294z6pgr","slide":11,"text":"Sistem menyimpan sinyal kemampuan, bukan angka untuk anak.","textPreview":"Sistem menyimpan sinyal kemampuan, bukan angka untuk anak.","textChars":58,"textLines":1,"bbox":[106,400,468,50]}
+{"kind":"shape","id":"sh/d0fi54fe","slide":11,"bbox":[64,488,30,30]}
+{"kind":"textbox","id":"sh/cz6hczyt","slide":11,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,489,30,29]}
+{"kind":"textbox","id":"sh/byx03ex8","slide":11,"text":"Bisa dilewati","textPreview":"Bisa dilewati","textChars":13,"textLines":1,"bbox":[106,487,468,25]}
+{"kind":"textbox","id":"sh/qxoza9gn","slide":11,"text":"Orang tua dapat berhenti bila anak tidak nyaman.","textPreview":"Orang tua dapat berhenti bila anak tidak nyaman.","textChars":48,"textLines":1,"bbox":[106,514,468,50]}
+{"kind":"textbox","id":"sh/l4zi9ofa","slide":11,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/zpo9e8","slide":11,"text":"Asesmen awal menggunakan tugas sederhana dan hasilnya hanya memengaruhi rekomendasi titik mulai.\n\n[Sources]\n- https://repositori.kemendikdasmen.go.id/33597/\n[/Sources]"}
+{"kind":"slide","id":"sl/vx30ga","slide":12,"title":"LAYAR S06","textShapes":25}
+{"kind":"textbox","id":"sh/ponq5076","slide":12,"text":"LAYAR S06","textPreview":"LAYAR S06","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/2lc7al8f","slide":12,"text":"Beranda anak hanya menampilkan keputusan yang diperlukan","textPreview":"Beranda anak hanya menampilkan keputusan yang diperlukan","textChars":56,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/3ml83qp0","slide":12,"text":"Satu misi rekomendasi menjadi fokus; progres lain tetap terlihat sebagai konteks.","textPreview":"Satu misi rekomendasi menjadi fokus; progres lain tetap terlihat sebagai konteks.","textChars":81,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/cbe9gvqh","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/dcnq9072","slide":12,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/qpw7e58r","slide":12,"bbox":[764,214,320,450]}
+{"kind":"shape","id":"sh/ra587qpw","slide":12,"bbox":[774,224,300,430]}
+{"kind":"shape","id":"sh/0fy9kfqt","slide":12,"bbox":[892,220,64,8]}
+{"kind":"textbox","id":"sh/1g7qdk7e","slide":12,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[786,231,48,15]}
+{"kind":"textbox","id":"sh/xwbalg7u","slide":12,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1026,229,36,15]}
+{"kind":"textbox","id":"sh/wv2tsv69","slide":12,"text":"Halo, Aira!","textPreview":"Halo, Aira!","textChars":11,"textLines":1,"bbox":[796,260,150,28]}
+{"kind":"shape","id":"sh/vutsjqpo","slide":12,"bbox":[1018,252,38,38]}
+{"kind":"textbox","id":"sh/atkbqloj","slide":12,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[1018,253,38,37]}
+{"kind":"shape","id":"sh/50vup076","slide":12,"bbox":[796,312,256,176]}
+{"kind":"shape","id":"sh/kzmtwv6l","slide":12,"bbox":[816,332,112,26]}
+{"kind":"textbox","id":"sh/jydsnqp0","slide":12,"text":"MISI HARI INI","textPreview":"MISI HARI INI","textChars":13,"textLines":1,"bbox":[824,332,96,26]}
+{"kind":"textbox","id":"sh/ix4bulof","slide":12,"text":"Cari yang Sama","textPreview":"Cari yang Sama","textChars":14,"textLines":1,"bbox":[816,374,216,32]}
+{"kind":"textbox","id":"sh/l4radw7m","slide":12,"text":"Latih perhatian visual\n± 3 menit","textPreview":"Latih perhatian visual | ± 3 menit","textChars":32,"textLines":2,"bbox":[816,414,216,42]}
+{"kind":"shape","id":"sh/03itkb61","slide":12,"bbox":[816,454,216,44]}
+{"kind":"textbox","id":"sh/cj61gvi9","slide":12,"text":"MULAI","textPreview":"MULAI","textChars":5,"textLines":1,"bbox":[824,455,200,42]}
+{"kind":"textbox","id":"sh/dkf2p0ju","slide":12,"text":"Perjalananmu","textPreview":"Perjalananmu","textChars":12,"textLines":1,"bbox":[796,522,150,24]}
+{"kind":"shape","id":"sh/qhoje503","slide":12,"bbox":[796,558,256,10]}
+{"kind":"shape","id":"sh/bixknq1o","slide":12,"bbox":[796,558,81.92,10]}
+{"kind":"textbox","id":"sh/0n6lkfil","slide":12,"text":"4 dari 12 langkah","textPreview":"4 dari 12 langkah","textChars":17,"textLines":1,"bbox":[796,576,256,20]}
+{"kind":"shape","id":"sh/loz2tkjq","slide":12,"bbox":[796,612,256,42]}
+{"kind":"textbox","id":"sh/yloji50f","slide":12,"text":"LIHAT PETA","textPreview":"LIHAT PETA","textChars":10,"textLines":1,"bbox":[804,613,240,40]}
+{"kind":"shape","id":"sh/zmxkra10","slide":12,"bbox":[64,266,30,30]}
+{"kind":"textbox","id":"sh/8rqlofih","slide":12,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,267,30,29]}
+{"kind":"textbox","id":"sh/9cz2xkj2","slide":12,"text":"Fokus harian","textPreview":"Fokus harian","textChars":12,"textLines":1,"bbox":[106,265,468,25]}
+{"kind":"textbox","id":"sh/j614nel4","slide":12,"text":"Rekomendasi utama mengurangi pilihan berlebih.","textPreview":"Rekomendasi utama mengurangi pilihan berlebih.","textChars":46,"textLines":1,"bbox":[106,292,468,50]}
+{"kind":"shape","id":"sh/ilsnutkj","slide":12,"bbox":[64,380,30,30]}
+{"kind":"textbox","id":"sh/583mpo3a","slide":12,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,381,30,29]}
+{"kind":"textbox","id":"sh/47u5wj2p","slide":12,"text":"Durasi transparan","textPreview":"Durasi transparan","textChars":17,"textLines":1,"bbox":[106,379,468,25]}
+{"kind":"textbox","id":"sh/vi14jel8","slide":12,"text":"Anak dan orang tua tahu sesi akan singkat.","textPreview":"Anak dan orang tua tahu sesi akan singkat.","textChars":42,"textLines":1,"bbox":[106,406,468,50]}
+{"kind":"shape","id":"sh/uhsnq9kn","slide":12,"bbox":[64,494,30,30]}
+{"kind":"textbox","id":"sh/hkjmlo3y","slide":12,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,495,30,29]}
+{"kind":"textbox","id":"sh/wja5sj2t","slide":12,"text":"Peta sebagai konteks","textPreview":"Peta sebagai konteks","textChars":20,"textLines":1,"bbox":[106,493,468,25]}
+{"kind":"textbox","id":"sh/felovylc","slide":12,"text":"Peta tersedia, tetapi tidak mengalahkan misi utama.","textPreview":"Peta tersedia, tetapi tidak mengalahkan misi utama.","textChars":51,"textLines":1,"bbox":[106,520,468,50]}
+{"kind":"textbox","id":"sh/edcn2dkr","slide":12,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/vx30ga","slide":12,"text":"Beranda anak mengutamakan satu misi rekomendasi dan satu CTA."}
+{"kind":"slide","id":"sl/7d1g21","slide":13,"title":"LAYAR S07","textShapes":24}
+{"kind":"textbox","id":"sh/s7excni5","slide":13,"text":"LAYAR S07","textPreview":"LAYAR S07","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/765g3i1k","slide":13,"text":"Peta SETAPAK mengubah progres menjadi perjalanan","textPreview":"Peta SETAPAK mengubah progres menjadi perjalanan","textChars":48,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/65wfad0z","slide":13,"text":"Node berikutnya jelas, node mendatang terlihat, dan node terkunci tidak terasa menghukum.","textPreview":"Node berikutnya jelas, node mendatang terlihat, dan node terkunci tidak terasa menghukum.","textChars":89,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/hc7y9szm","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/gbyxgni1","slide":13,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/fa5g7i1g","slide":13,"bbox":[760,214,324,450]}
+{"kind":"shape","id":"sh/u9wfed0b","slide":13,"bbox":[770,224,304,430]}
+{"kind":"shape","id":"sh/p07ydszy","slide":13,"bbox":[890,220,64,8]}
+{"kind":"textbox","id":"sh/4zyxk7id","slide":13,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[782,231,48,15]}
+{"kind":"textbox","id":"sh/y5ovqx47","slide":13,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1026,229,36,15]}
+{"kind":"textbox","id":"sh/z6xwz2lc","slide":13,"text":"‹","textPreview":"‹","textChars":1,"textLines":1,"bbox":[782,251,24,28]}
+{"kind":"textbox","id":"sh/076ds7mx","slide":13,"text":"Peta SETAPAK","textPreview":"Peta SETAPAK","textChars":12,"textLines":1,"bbox":[808,254,226,26]}
+{"kind":"shape","id":"sh/l8fe1c3i","slide":13,"bbox":[840,524,108,60]}
+{"kind":"shape","id":"sh/mtovuh43","slide":13,"bbox":[866,450,82,74]}
+{"kind":"shape","id":"sh/7uxw3mlo","slide":13,"bbox":[866,382,102,68]}
+{"kind":"shape","id":"sh/8vqdw7m9","slide":13,"bbox":[892,314,76,68]}
+{"kind":"shape","id":"sh/9wze5c3u","slide":13,"bbox":[810,554,60,60]}
+{"kind":"textbox","id":"sh/2x4vid4z","slide":13,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[810,554,60,60]}
+{"kind":"shape","id":"sh/3ydcrilk","slide":13,"bbox":[918,494,60,60]}
+{"kind":"textbox","id":"sh/ri9sje1c","slide":13,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[918,494,60,60]}
+{"kind":"shape","id":"sh/6h0bq9kr","slide":13,"bbox":[836,420,60,60]}
+{"kind":"textbox","id":"sh/t4raloj2","slide":13,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[836,420,60,60]}
+{"kind":"shape","id":"sh/s3itsj2h","slide":13,"bbox":[938,352,60,60]}
+{"kind":"textbox","id":"sh/je9sfe10","slide":13,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[938,352,60,60]}
+{"kind":"shape","id":"sh/id0bm9kf","slide":13,"bbox":[862,284,60,60]}
+{"kind":"textbox","id":"sh/5grah4j6","slide":13,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[862,284,60,60]}
+{"kind":"shape","id":"sh/4fitoz2l","slide":13,"bbox":[828,629,170,28]}
+{"kind":"textbox","id":"sh/3atsry14","slide":13,"text":"LANGKAH BERIKUTNYA","textPreview":"LANGKAH BERIKUTNYA","textChars":18,"textLines":1,"bbox":[836,629,154,28]}
+{"kind":"shape","id":"sh/29kbytkz","slide":13,"bbox":[64,260,30,30]}
+{"kind":"textbox","id":"sh/kfepsvih","slide":13,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,261,30,29]}
+{"kind":"textbox","id":"sh/lgnql0zm","slide":13,"text":"Jalur tidak linear kaku","textPreview":"Jalur tidak linear kaku","textChars":23,"textLines":1,"bbox":[106,259,478,25]}
+{"kind":"textbox","id":"sh/ytc7ql0b","slide":13,"text":"Rekomendasi mengarahkan, tetapi orang tua bisa mengulang.","textPreview":"Rekomendasi mengarahkan, tetapi orang tua bisa mengulang.","textChars":57,"textLines":1,"bbox":[106,286,478,50]}
+{"kind":"shape","id":"sh/ze58jqhw","slide":13,"bbox":[64,382,30,30]}
+{"kind":"textbox","id":"sh/8jepwfid","slide":13,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,383,30,29]}
+{"kind":"textbox","id":"sh/9knqp0zy","slide":13,"text":"Terkunci dengan lembut","textPreview":"Terkunci dengan lembut","textChars":22,"textLines":1,"bbox":[106,381,478,25]}
+{"kind":"textbox","id":"sh/mhw7u507","slide":13,"text":"Gunakan warna netral dan alasan yang positif.","textPreview":"Gunakan warna netral dan alasan yang positif.","textChars":45,"textLines":1,"bbox":[106,408,478,50]}
+{"kind":"shape","id":"sh/7i58nahs","slide":13,"bbox":[64,504,30,30]}
+{"kind":"textbox","id":"sh/wnyp0fi9","slide":13,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,505,30,29]}
+{"kind":"textbox","id":"sh/ho7qtkzu","slide":13,"text":"Capaian menetap","textPreview":"Capaian menetap","textChars":15,"textLines":1,"bbox":[106,503,478,25]}
+{"kind":"textbox","id":"sh/hkfitgzy","slide":13,"text":"Langkah selesai tetap bisa dimainkan kembali.","textPreview":"Langkah selesai tetap bisa dimainkan kembali.","textChars":45,"textLines":1,"bbox":[106,530,478,50]}
+{"kind":"textbox","id":"sh/gj6hkbid","slide":13,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/7d1g21","slide":13,"text":"Peta adalah metafora progres. Hindari leaderboard atau perbandingan antar-anak."}
+{"kind":"slide","id":"sl/jxf3fa","slide":14,"title":"LAYAR S08","textShapes":29}
+{"kind":"textbox","id":"sh/2dkfmd4f","slide":14,"text":"LAYAR S08","textPreview":"LAYAR S08","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/pgbyxsnq","slide":14,"text":"Mesin aktivitas memiliki empat keadaan yang selalu dapat diprediksi","textPreview":"Mesin aktivitas memiliki empat keadaan yang selalu dapat diprediksi","textChars":67,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/of2honm5","slide":14,"text":"Normal, bantuan, berhasil, dan jeda memakai struktur yang sama agar anak tidak kehilangan orientasi.","textPreview":"Normal, bantuan, berhasil, dan jeda memakai struktur yang sama agar anak tidak kehilangan orientasi.","textChars":100,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/bidgzi5w","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/ahkzqx4b","slide":14,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/xkvy1s32","slide":14,"bbox":[64,246,252,372]}
+{"kind":"shape","id":"sh/wjmhsnmh","slide":14,"bbox":[74,256,232,352]}
+{"kind":"shape","id":"sh/rm9gny5s","slide":14,"bbox":[158,252,64,8]}
+{"kind":"textbox","id":"sh/ql0fet47","slide":14,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[86,263,48,15]}
+{"kind":"textbox","id":"sh/ozylojyp","slide":14,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[258,261,36,15]}
+{"kind":"shape","id":"sh/9072hofa","slide":14,"bbox":[92,296,196,26]}
+{"kind":"textbox","id":"sh/2dw3m9gj","slide":14,"text":"NORMAL","textPreview":"NORMAL","textChars":6,"textLines":1,"bbox":[100,296,180,26]}
+{"kind":"textbox","id":"sh/ny5kfex4","slide":14,"text":"Pilih yang sama","textPreview":"Pilih yang sama","textChars":15,"textLines":1,"bbox":[96,356,188,40]}
+{"kind":"shape","id":"sh/w3ylsjyl","slide":14,"bbox":[96,418,188,84]}
+{"kind":"textbox","id":"sh/x472lof6","slide":14,"text":"A  B  A","textPreview":"A  B  A","textChars":7,"textLines":1,"bbox":[106,440,168,38]}
+{"kind":"shape","id":"sh/a1g3qtgv","slide":14,"bbox":[98,542,184,44]}
+{"kind":"textbox","id":"sh/b2pkjex0","slide":14,"text":"PILIH","textPreview":"PILIH","textChars":5,"textLines":1,"bbox":[106,543,168,42]}
+{"kind":"shape","id":"sh/s7u1gzyh","slide":14,"bbox":[360,246,252,372]}
+{"kind":"shape","id":"sh/d8n294f2","slide":14,"bbox":[370,256,232,352]}
+{"kind":"shape","id":"sh/t4fidg7q","slide":14,"bbox":[454,252,64,8]}
+{"kind":"textbox","id":"sh/s3mhkvq5","slide":14,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[382,263,48,15]}
+{"kind":"textbox","id":"sh/72d0bq9k","slide":14,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[554,261,36,15]}
+{"kind":"shape","id":"sh/614zil8f","slide":14,"bbox":[388,296,196,26]}
+{"kind":"textbox","id":"sh/hsfih072","slide":14,"text":"BANTUAN","textPreview":"BANTUAN","textChars":7,"textLines":1,"bbox":[396,296,180,26]}
+{"kind":"textbox","id":"sh/gr61ovqh","slide":14,"text":"Lihat contoh","textPreview":"Lihat contoh","textChars":12,"textLines":1,"bbox":[392,356,188,40]}
+{"kind":"shape","id":"sh/f6x0fqpw","slide":14,"bbox":[392,418,188,84]}
+{"kind":"textbox","id":"sh/u5ojml8b","slide":14,"text":"A  →  A","textPreview":"A  →  A","textChars":7,"textLines":1,"bbox":[402,440,168,38]}
+{"kind":"shape","id":"sh/pwzil07y","slide":14,"bbox":[394,542,184,44]}
+{"kind":"textbox","id":"sh/4vq1sfqd","slide":14,"text":"COBA LAGI","textPreview":"COBA LAGI","textChars":9,"textLines":1,"bbox":[402,543,168,42]}
+{"kind":"shape","id":"sh/m10f6xov","slide":14,"bbox":[656,246,252,372]}
+{"kind":"shape","id":"sh/n29gf2pg","slide":14,"bbox":[666,256,232,352]}
+{"kind":"shape","id":"sh/83ix8761","slide":14,"bbox":[750,252,64,8]}
+{"kind":"textbox","id":"sh/94byhc7m","slide":14,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[678,263,48,15]}
+{"kind":"textbox","id":"sh/a5kfaho7","slide":14,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[850,261,36,15]}
+{"kind":"shape","id":"sh/v6tgjm5c","slide":14,"bbox":[684,296,196,26]}
+{"kind":"textbox","id":"sh/w72xcr6x","slide":14,"text":"BERHASIL","textPreview":"BERHASIL","textChars":8,"textLines":1,"bbox":[692,296,180,26]}
+{"kind":"textbox","id":"sh/x8bylcni","slide":14,"text":"Hebat!","textPreview":"Hebat!","textChars":6,"textLines":1,"bbox":[688,356,188,40]}
+{"kind":"shape","id":"sh/i9kfeho3","slide":14,"bbox":[688,418,188,84]}
+{"kind":"textbox","id":"sh/jatgnm5o","slide":14,"text":"★  +1","textPreview":"★  +1","textChars":5,"textLines":1,"bbox":[698,440,168,38]}
+{"kind":"shape","id":"sh/7epob2tg","slide":14,"bbox":[690,542,184,44]}
+{"kind":"textbox","id":"sh/6dwnixcv","slide":14,"text":"LANJUT","textPreview":"LANJUT","textChars":6,"textLines":1,"bbox":[698,543,168,42]}
+{"kind":"shape","id":"sh/tg76dsbm","slide":14,"bbox":[952,246,252,372]}
+{"kind":"shape","id":"sh/sfypknu1","slide":14,"bbox":[962,256,232,352]}
+{"kind":"shape","id":"sh/fipof2ts","slide":14,"bbox":[1046,252,64,8]}
+{"kind":"textbox","id":"sh/uhg7mxc7","slide":14,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[974,263,48,15]}
+{"kind":"textbox","id":"sh/hk76hcbi","slide":14,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1146,261,36,15]}
+{"kind":"shape","id":"sh/gjypo7ud","slide":14,"bbox":[980,296,196,26]}
+{"kind":"textbox","id":"sh/vm5o3yt8","slide":14,"text":"JEDA","textPreview":"JEDA","textChars":4,"textLines":1,"bbox":[988,296,180,26]}
+{"kind":"textbox","id":"sh/alcnadcn","slide":14,"text":"Istirahat?","textPreview":"Istirahat?","textChars":10,"textLines":1,"bbox":[984,356,188,40]}
+{"kind":"shape","id":"sh/0ralkzal","slide":14,"bbox":[984,418,188,84]}
+{"kind":"textbox","id":"sh/lsjmd4r6","slide":14,"text":"Tarik napas","textPreview":"Tarik napas","textChars":11,"textLines":1,"bbox":[994,440,168,38]}
+{"kind":"shape","id":"sh/eps3i9sf","slide":14,"bbox":[986,542,184,44]}
+{"kind":"textbox","id":"sh/zq1kbe90","slide":14,"text":"KEMBALI","textPreview":"KEMBALI","textChars":7,"textLines":1,"bbox":[994,543,168,42]}
+{"kind":"textbox","id":"sh/cnalgzap","slide":14,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/jxf3fa","slide":14,"text":"State machine ini menjadi acuan komponen Activity Engine untuk semua misi layar."}
+{"kind":"slide","id":"sl/l121nx","slide":15,"title":"LAYAR S09","textShapes":21}
+{"kind":"textbox","id":"sh/m1gz25cn","slide":15,"text":"LAYAR S09","textPreview":"LAYAR S09","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/9o7idkbe","slide":15,"text":"Misi dunia nyata memindahkan belajar dari layar ke rumah","textPreview":"Misi dunia nyata memindahkan belajar dari layar ke rumah","textChars":56,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/8nyh4fut","slide":15,"text":"Instruksi anak singkat; detail pendampingan tersedia bagi orang tua.","textPreview":"Instruksi anak singkat; detail pendampingan tersedia bagi orang tua.","textChars":68,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/zyp07atc","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/exwzy5cr","slide":15,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/107i9kb2","slide":15,"bbox":[790,218,292,440]}
+{"kind":"shape","id":"sh/0zyh0fuh","slide":15,"bbox":[800,228,272,420]}
+{"kind":"shape","id":"sh/ju90jutg","slide":15,"bbox":[904,224,64,8]}
+{"kind":"textbox","id":"sh/it0ja9cv","slide":15,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[812,235,48,15]}
+{"kind":"textbox","id":"sh/83ilo7q5","slide":15,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1024,233,36,15]}
+{"kind":"textbox","id":"sh/94r2hcra","slide":15,"text":"‹","textPreview":"‹","textChars":1,"textLines":1,"bbox":[812,255,24,28]}
+{"kind":"textbox","id":"sh/m103mx8z","slide":15,"text":"Misi nyata","textPreview":"Misi nyata","textChars":10,"textLines":1,"bbox":[838,258,194,26]}
+{"kind":"shape","id":"sh/729kf29k","slide":15,"bbox":[1030,255,28,28]}
+{"kind":"textbox","id":"sh/kzylknqt","slide":15,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[1030,256,28,27]}
+{"kind":"shape","id":"sh/l072dsre","slide":15,"bbox":[888,310,86,86]}
+{"kind":"textbox","id":"sh/yxg3ix8n","slide":15,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[888,311,86,85]}
+{"kind":"textbox","id":"sh/zypkbi98","slide":15,"text":"Cari 3 benda\nberwarna biru","textPreview":"Cari 3 benda | berwarna biru","textChars":26,"textLines":2,"bbox":[832,422,208,70]}
+{"kind":"textbox","id":"sh/cby1gnqx","slide":15,"text":"Lihat di sekitarmu.\nAjak orang tua, ya.","textPreview":"Lihat di sekitarmu. | Ajak orang tua, ya.","textChars":39,"textLines":2,"bbox":[836,500,200,46]}
+{"kind":"shape","id":"sh/xw729sri","slide":15,"bbox":[828,592,216,48]}
+{"kind":"textbox","id":"sh/dszid4j6","slide":15,"text":"SUDAH SELESAI","textPreview":"SUDAH SELESAI","textChars":13,"textLines":1,"bbox":[836,593,200,46]}
+{"kind":"textbox","id":"sh/crq1kjil","slide":15,"text":"POLA PENDAMPINGAN","textPreview":"POLA PENDAMPINGAN","textChars":17,"textLines":1,"bbox":[64,260,500,22]}
+{"kind":"shape","id":"sh/rqh0be10","slide":15,"bbox":[64,306,500,70]}
+{"kind":"shape","id":"sh/qp8zi9kf","slide":15,"bbox":[82,323,36,36]}
+{"kind":"textbox","id":"sh/p4fi94ju","slide":15,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,324,36,35]}
+{"kind":"textbox","id":"sh/436hgz2p","slide":15,"text":"Anak melihat instruksi","textPreview":"Anak melihat instruksi","textChars":22,"textLines":1,"bbox":[138,322,394,38]}
+{"kind":"shape","id":"sh/32x07u14","slide":15,"bbox":[64,398,500,70]}
+{"kind":"shape","id":"sh/21ozepkj","slide":15,"bbox":[82,415,36,36]}
+{"kind":"textbox","id":"sh/9kjiloje","slide":15,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[82,416,36,35]}
+{"kind":"textbox","id":"sh/oza1s3it","slide":15,"text":"Orang tua mendampingi","textPreview":"Orang tua mendampingi","textChars":21,"textLines":1,"bbox":[138,414,394,38]}
+{"kind":"shape","id":"sh/65kfml0b","slide":15,"bbox":[64,490,500,70]}
+{"kind":"shape","id":"sh/76dgfqhw","slide":15,"bbox":[82,507,36,36]}
+{"kind":"textbox","id":"sh/87mxovih","slide":15,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[82,508,36,35]}
+{"kind":"textbox","id":"sh/t8vyh0zm","slide":15,"text":"Anak menandai selesai","textPreview":"Anak menandai selesai","textChars":21,"textLines":1,"bbox":[138,506,394,38]}
+{"kind":"textbox","id":"sh/y1kfil0z","slide":15,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/l121nx","slide":15,"text":"Misi nyata mengurangi waktu layar dan memperkuat co-play bersama orang tua.\n\n[Sources]\n- https://www.who.int/publications/i/item/9789241550536\n- https://publications.aap.org/aapnews/news/12960/Policy-addresses-how-to-help-parents-manage-young\n[/Sources]"}
+{"kind":"slide","id":"sl/42b9ix","slide":16,"title":"LAYAR S10","textShapes":21}
+{"kind":"textbox","id":"sh/4ryt0zul","slide":16,"text":"LAYAR S10","textPreview":"LAYAR S10","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/3qpc7ud0","slide":16,"text":"Hadiah menutup sesi dengan rasa berhasil dan satu refleksi","textPreview":"Hadiah menutup sesi dengan rasa berhasil dan satu refleksi","textChars":58,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/i5gbypcf","slide":16,"text":"Penguatan berfokus pada usaha dan proses, bukan sekadar benar atau salah.","textPreview":"Penguatan berfokus pada usaha dan proses, bukan sekadar benar atau salah.","textChars":73,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/h47u5kvu","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/g3ytwfup","slide":16,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/v2pc3ad4","slide":16,"bbox":[770,214,314,450]}
+{"kind":"shape","id":"sh/u1wbu5cj","slide":16,"bbox":[780,224,294,430]}
+{"kind":"shape","id":"sh/10buhove","slide":16,"bbox":[895,220,64,8]}
+{"kind":"textbox","id":"sh/0zit8jut","slide":16,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[792,231,48,15]}
+{"kind":"textbox","id":"sh/qdwratkb","slide":16,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1026,229,36,15]}
+{"kind":"shape","id":"sh/re5s3e1w","slide":16,"bbox":[808,300,18,18]}
+{"kind":"shape","id":"sh/sfe9cjih","slide":16,"bbox":[992,314,14,14]}
+{"kind":"shape","id":"sh/dgna5oj2","slide":16,"bbox":[832,394,12,12]}
+{"kind":"shape","id":"sh/i9cr69kf","slide":16,"bbox":[1000,412,18,18]}
+{"kind":"textbox","id":"sh/3alsze1k","slide":16,"text":"★","textPreview":"★","textChars":1,"textLines":1,"bbox":[860,294,120,120]}
+{"kind":"textbox","id":"sh/4bu98j25","slide":16,"text":"Hebat, Aira!","textPreview":"Hebat, Aira!","textChars":12,"textLines":1,"bbox":[818,426,218,38]}
+{"kind":"textbox","id":"sh/5cna1ojq","slide":16,"text":"Kamu menyelesaikan\nCari yang Sama","textPreview":"Kamu menyelesaikan | Cari yang Sama","textChars":33,"textLines":2,"bbox":[822,474,210,46]}
+{"kind":"shape","id":"sh/25grid0j","slide":16,"bbox":[852,538,150,34]}
+{"kind":"textbox","id":"sh/n6psby14","slide":16,"text":"+ 1 LANGKAH","textPreview":"+ 1 LANGKAH","textChars":11,"textLines":1,"bbox":[860,538,134,34]}
+{"kind":"shape","id":"sh/jqho3qhg","slide":16,"bbox":[808,604,238,46]}
+{"kind":"textbox","id":"sh/yp87a50v","slide":16,"text":"SELESAI","textPreview":"SELESAI","textChars":7,"textLines":1,"bbox":[816,605,222,44]}
+{"kind":"shape","id":"sh/lsz650zm","slide":16,"bbox":[64,266,30,30]}
+{"kind":"textbox","id":"sh/krqpcvi1","slide":16,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,267,30,29]}
+{"kind":"textbox","id":"sh/7e1o7ahc","slide":16,"text":"Rayakan usaha","textPreview":"Rayakan usaha","textChars":13,"textLines":1,"bbox":[106,265,464,25]}
+{"kind":"textbox","id":"sh/6ds7e507","slide":16,"text":"Gunakan kalimat spesifik: mencoba, mendengar, mengamati.","textPreview":"Gunakan kalimat spesifik: mencoba, mendengar, mengamati.","textChars":56,"textLines":1,"bbox":[106,292,464,50]}
+{"kind":"shape","id":"sh/tgj69kzi","slide":16,"bbox":[64,386,30,30]}
+{"kind":"textbox","id":"sh/8fapgfyx","slide":16,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,387,30,29]}
+{"kind":"textbox","id":"sh/vi1obaho","slide":16,"text":"Hadiah ringan","textPreview":"Hadiah ringan","textChars":13,"textLines":1,"bbox":[106,385,464,25]}
+{"kind":"textbox","id":"sh/uhs7ipg3","slide":16,"text":"Bintang dan progres mendukung perjalanan, bukan kompetisi.","textPreview":"Bintang dan progres mendukung perjalanan, bukan kompetisi.","textChars":58,"textLines":1,"bbox":[106,412,464,50]}
+{"kind":"shape","id":"sh/snu5szeh","slide":16,"bbox":[64,506,30,30]}
+{"kind":"textbox","id":"sh/do361kfm","slide":16,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,507,30,29]}
+{"kind":"textbox","id":"sh/qlcnqpwb","slide":16,"text":"Refleksi orang tua","textPreview":"Refleksi orang tua","textChars":18,"textLines":1,"bbox":[106,505,464,25]}
+{"kind":"textbox","id":"sh/rmlozuxw","slide":16,"text":"Satu pertanyaan singkat muncul setelah ruang anak ditutup.","textPreview":"Satu pertanyaan singkat muncul setelah ruang anak ditutup.","textChars":58,"textLines":1,"bbox":[106,532,464,50]}
+{"kind":"textbox","id":"sh/4ja5ofe5","slide":16,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/42b9ix","slide":16,"text":"Reward bersifat intrinsik dan progresif; tidak ada leaderboard atau perbandingan."}
+{"kind":"slide","id":"sl/iyv7oz","slide":17,"title":"LAYAR S11","textShapes":21}
+{"kind":"textbox","id":"sh/ipsjy5ov","slide":17,"text":"LAYAR S11","textPreview":"LAYAR S11","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/5sji9knm","slide":17,"text":"Dashboard menerjemahkan aktivitas menjadi langkah pendampingan","textPreview":"Dashboard menerjemahkan aktivitas menjadi langkah pendampingan","textChars":62,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/kra10f61","slide":17,"text":"Orang tua melihat pola perkembangan dan tindakan berikutnya, bukan tumpukan angka.","textPreview":"Orang tua melihat pola perkembangan dan tindakan berikutnya, bukan tumpukan angka.","textChars":82,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/vmh03qpk","slide":17,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/al8zuloz","slide":17,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/xozi50na","slide":17,"bbox":[64,234,1152,386]}
+{"kind":"textbox","id":"sh/wnq1wv65","slide":17,"text":"Ringkasan Aira","textPreview":"Ringkasan Aira","textChars":14,"textLines":1,"bbox":[92,258,320,32]}
+{"kind":"shape","id":"sh/fil0fu5o","slide":17,"bbox":[1016,256,158,30]}
+{"kind":"textbox","id":"sh/uhcj6po3","slide":17,"text":"MINGGU INI","textPreview":"MINGGU INI","textChars":10,"textLines":1,"bbox":[1024,256,142,30]}
+{"kind":"shape","id":"sh/4naxo7ux","slide":17,"bbox":[92,312,246,124]}
+{"kind":"textbox","id":"sh/5o3yhcb2","slide":17,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[116,330,92,58]}
+{"kind":"textbox","id":"sh/ilsfmxcr","slide":17,"text":"misi selesai","textPreview":"misi selesai","textChars":12,"textLines":1,"bbox":[116,390,170,24]}
+{"kind":"shape","id":"sh/jm1gf2tc","slide":17,"bbox":[362,312,246,124]}
+{"kind":"textbox","id":"sh/wjaxk7ul","slide":17,"text":"18 mnt","textPreview":"18 mnt","textChars":6,"textLines":1,"bbox":[386,330,180,58]}
+{"kind":"textbox","id":"sh/hkjydsb6","slide":17,"text":"aktivitas terpandu","textPreview":"aktivitas terpandu","textChars":18,"textLines":1,"bbox":[386,390,180,24]}
+{"kind":"shape","id":"sh/uhsfixcf","slide":17,"bbox":[632,312,246,124]}
+{"kind":"textbox","id":"sh/vi1wb2t0","slide":17,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[656,330,90,58]}
+{"kind":"textbox","id":"sh/8fqxgnup","slide":17,"text":"misi dunia nyata","textPreview":"misi dunia nyata","textChars":16,"textLines":1,"bbox":[656,390,190,24]}
+{"kind":"shape","id":"sh/9gze9sba","slide":17,"bbox":[902,312,272,124]}
+{"kind":"textbox","id":"sh/p0rmxkjm","slide":17,"text":"Konsisten","textPreview":"Konsisten","textChars":9,"textLines":1,"bbox":[926,342,224,34]}
+{"kind":"textbox","id":"sh/ozyl4fi1","slide":17,"text":"ritme belajar","textPreview":"ritme belajar","textChars":13,"textLines":1,"bbox":[926,390,200,24]}
+{"kind":"textbox","id":"sh/nyp4va1g","slide":17,"text":"Area perkembangan","textPreview":"Area perkembangan","textChars":17,"textLines":1,"bbox":[92,474,300,26]}
+{"kind":"textbox","id":"sh/2xg3250v","slide":17,"text":"Perhatian visual","textPreview":"Perhatian visual","textChars":16,"textLines":1,"bbox":[92,516,180,20]}
+{"kind":"shape","id":"sh/1w7mtkjq","slide":17,"bbox":[280,520,310,10]}
+{"kind":"shape","id":"sh/0vyl0fi5","slide":17,"bbox":[280,520,223.2,10]}
+{"kind":"textbox","id":"sh/fap4ra1k","slide":17,"text":"Motorik halus","textPreview":"Motorik halus","textChars":13,"textLines":1,"bbox":[92,554,180,20]}
+{"kind":"shape","id":"sh/e9g3y50z","slide":17,"bbox":[280,558,310,10]}
+{"kind":"shape","id":"sh/lsbm54ju","slide":17,"bbox":[280,558,173.6,10]}
+{"kind":"textbox","id":"sh/kr25czi9","slide":17,"text":"Bahasa & cerita","textPreview":"Bahasa & cerita","textChars":15,"textLines":1,"bbox":[92,592,180,20]}
+{"kind":"shape","id":"sh/idcjq1gr","slide":17,"bbox":[280,596,310,10]}
+{"kind":"shape","id":"sh/jelkz6hc","slide":17,"bbox":[280,596,198.4,10]}
+{"kind":"shape","id":"sh/4fu1sbyx","slide":17,"bbox":[650,474,524,108]}
+{"kind":"textbox","id":"sh/5gn21gzi","slide":17,"text":"Rekomendasi berikutnya","textPreview":"Rekomendasi berikutnya","textChars":22,"textLines":1,"bbox":[674,492,260,24]}
+{"kind":"textbox","id":"sh/u9cjm1gv","slide":17,"text":"Ulangi “Cerita Pendek” dan ajak Aira\nmenyebutkan dua tokoh yang diingat.","textPreview":"Ulangi “Cerita Pendek” dan ajak Aira | menyebutkan dua tokoh yang diingat.","textChars":72,"textLines":2,"bbox":[674,526,454,44]}
+{"kind":"textbox","id":"sh/val0vmh0","slide":17,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/iyv7oz","slide":17,"text":"Dashboard berfokus pada tren kualitatif dan rekomendasi yang dapat dilakukan orang tua."}
+{"kind":"slide","id":"sl/9utyix","slide":18,"title":"LAYAR S12","textShapes":19}
+{"kind":"textbox","id":"sh/etczqt4r","slide":18,"text":"LAYAR S12","textPreview":"LAYAR S12","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/1g3il832","slide":18,"text":"Laporan mingguan merangkum cerita perkembangan","textPreview":"Laporan mingguan merangkum cerita perkembangan","textChars":46,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/0vuhs3mh","slide":18,"text":"Format satu halaman membuat progres mudah dibaca, disimpan, atau dibahas bersama pendidik.","textPreview":"Format satu halaman membuat progres mudah dibaca, disimpan, atau dibahas bersama pendidik.","textChars":90,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/nil0nil8","slide":18,"text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/2hczud4n","slide":18,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/pknip83e","slide":18,"bbox":[168,232,592,410]}
+{"kind":"textbox","id":"sh/ojuhwnmt","slide":18,"text":"SETAPAK","textPreview":"SETAPAK","textChars":7,"textLines":1,"bbox":[200,254,180,34]}
+{"kind":"textbox","id":"sh/bm50ril4","slide":18,"text":"Laporan Mingguan Aira","textPreview":"Laporan Mingguan Aira","textChars":21,"textLines":1,"bbox":[200,306,500,34]}
+{"kind":"textbox","id":"sh/alwzyd4z","slide":18,"text":"20–26 Juli 2026","textPreview":"20–26 Juli 2026","textChars":15,"textLines":1,"bbox":[200,346,300,24]}
+{"kind":"shape","id":"sh/ov2p4ja1","slide":18,"bbox":[200,390,528,78]}
+{"kind":"textbox","id":"sh/pgbqxobm","slide":18,"text":"Yang paling terlihat","textPreview":"Yang paling terlihat","textChars":20,"textLines":1,"bbox":[220,405,220,20]}
+{"kind":"textbox","id":"sh/2tk729cv","slide":18,"text":"Aira semakin konsisten mengikuti instruksi dua langkah.","textPreview":"Aira semakin konsisten mengikuti instruksi dua langkah.","textChars":55,"textLines":1,"bbox":[220,434,470,24]}
+{"kind":"textbox","id":"sh/nut8vetg","slide":18,"text":"Aktivitas minggu ini","textPreview":"Aktivitas minggu ini","textChars":20,"textLines":1,"bbox":[200,500,240,24]}
+{"kind":"shape","id":"sh/cj2983ax","slide":18,"bbox":[200,538,154,34]}
+{"kind":"textbox","id":"sh/xkbq18bi","slide":18,"text":"4 misi selesai","textPreview":"4 misi selesai","textChars":14,"textLines":1,"bbox":[208,538,138,34]}
+{"kind":"shape","id":"sh/ahk76tsr","slide":18,"bbox":[372,538,154,34]}
+{"kind":"textbox","id":"sh/bit8zytc","slide":18,"text":"3 aktivitas nyata","textPreview":"3 aktivitas nyata","textChars":17,"textLines":1,"bbox":[380,538,138,34]}
+{"kind":"shape","id":"sh/knm9c3a9","slide":18,"bbox":[544,538,154,34]}
+{"kind":"textbox","id":"sh/lovq58be","slide":18,"text":"18 menit terpandu","textPreview":"18 menit terpandu","textChars":17,"textLines":1,"bbox":[552,538,138,34]}
+{"kind":"textbox","id":"sh/t4rqp83y","slide":18,"text":"Saran pekan depan: ulangi cerita dan lanjutkan pola bunyi awal.","textPreview":"Saran pekan depan: ulangi cerita dan lanjutkan pola bunyi awal.","textChars":63,"textLines":1,"bbox":[200,594,500,24]}
+{"kind":"shape","id":"sh/83ipw32d","slide":18,"bbox":[824,270,328,260]}
+{"kind":"textbox","id":"sh/7298nyls","slide":18,"text":"Ringkas, bukan rapor","textPreview":"Ringkas, bukan rapor","textChars":20,"textLines":1,"bbox":[852,300,272,38]}
+{"kind":"textbox","id":"sh/6107utk7","slide":18,"text":"• soroti perubahan\n• gunakan bahasa positif\n• berikan satu saran\n• hindari ranking","textPreview":"• soroti perubahan | • gunakan bahasa positif | • berikan satu saran | • hindari ranking","textChars":82,"textLines":4,"bbox":[852,360,250,130]}
+{"kind":"shape","id":"sh/h8bqt83u","slide":18,"bbox":[850,552,142,48]}
+{"kind":"textbox","id":"sh/g72p0329","slide":18,"text":"SIMPAN PDF","textPreview":"SIMPAN PDF","textChars":10,"textLines":1,"bbox":[858,553,126,46]}
+{"kind":"shape","id":"sh/v698rilo","slide":18,"bbox":[1008,552,142,48]}
+{"kind":"textbox","id":"sh/u507ydk3","slide":18,"text":"BAGIKAN","textPreview":"BAGIKAN","textChars":7,"textLines":1,"bbox":[1016,553,126,46]}
+{"kind":"textbox","id":"sh/xc7qho3q","slide":18,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/9utyix","slide":18,"text":"Laporan satu halaman menyajikan ringkasan kualitatif dan tindakan sederhana."}
+{"kind":"slide","id":"sl/nznfe8","slide":19,"title":"LAYAR S13","textShapes":33}
+{"kind":"textbox","id":"sh/lwzax4va","slide":19,"text":"LAYAR S13","textPreview":"LAYAR S13","textChars":9,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/ytor2pwj","slide":19,"text":"Privasi dan kendali diletakkan di tempat yang mudah ditemukan","textPreview":"Privasi dan kendali diletakkan di tempat yang mudah ditemukan","textChars":61,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/zuxsvud4","slide":19,"text":"Pengaturan menggunakan bahasa manfaat, bukan istilah teknis.","textPreview":"Pengaturan menggunakan bahasa manfaat, bukan istilah teknis.","textChars":60,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/cr690fed","slide":19,"text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/dsfatkvy","slide":19,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/qporypwn","slide":19,"bbox":[770,214,318,450]}
+{"kind":"shape","id":"sh/bqxsruxs","slide":19,"bbox":[780,224,298,430]}
+{"kind":"shape","id":"sh/wnatcjex","slide":19,"bbox":[897,220,64,8]}
+{"kind":"textbox","id":"sh/hoja5ovi","slide":19,"text":"09:41","textPreview":"09:41","textChars":5,"textLines":1,"bbox":[792,231,48,15]}
+{"kind":"textbox","id":"sh/pkv25gri","slide":19,"text":"•••","textPreview":"•••","textChars":3,"textLines":1,"bbox":[1030,229,36,15]}
+{"kind":"textbox","id":"sh/4jmlcbax","slide":19,"text":"‹","textPreview":"‹","textChars":1,"textLines":1,"bbox":[792,251,24,28]}
+{"kind":"textbox","id":"sh/3idk369c","slide":19,"text":"Pengaturan","textPreview":"Pengaturan","textChars":10,"textLines":1,"bbox":[818,254,220,26]}
+{"kind":"shape","id":"sh/2h43a1s7","slide":19,"bbox":[800,298,258,52]}
+{"kind":"textbox","id":"sh/hgb21wrm","slide":19,"text":"Profil anak","textPreview":"Profil anak","textChars":11,"textLines":1,"bbox":[814,307,160,20]}
+{"kind":"textbox","id":"sh/gf2l8ra1","slide":19,"text":"Nama, usia, avatar","textPreview":"Nama, usia, avatar","textChars":18,"textLines":1,"bbox":[814,328,180,16]}
+{"kind":"textbox","id":"sh/fetkz69g","slide":19,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1024,311,22,22]}
+{"kind":"shape","id":"sh/utk361sv","slide":19,"bbox":[800,360,258,52]}
+{"kind":"textbox","id":"sh/lcfmd0rq","slide":19,"text":"Waktu belajar","textPreview":"Waktu belajar","textChars":13,"textLines":1,"bbox":[814,369,160,20]}
+{"kind":"textbox","id":"sh/0b6lkva5","slide":19,"text":"Pengingat & jeda","textPreview":"Pengingat & jeda","textChars":16,"textLines":1,"bbox":[814,390,180,16]}
+{"kind":"textbox","id":"sh/k7yxw32t","slide":19,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1024,373,22,22]}
+{"kind":"shape","id":"sh/5s7e583y","slide":19,"bbox":[800,422,258,52]}
+{"kind":"textbox","id":"sh/i5gvutkn","slide":19,"text":"Audio","textPreview":"Audio","textChars":5,"textLines":1,"bbox":[814,431,160,20]}
+{"kind":"textbox","id":"sh/j6pw3yl8","slide":19,"text":"Suara instruksi","textPreview":"Suara instruksi","textChars":15,"textLines":1,"bbox":[814,452,180,16]}
+{"kind":"textbox","id":"sh/w3edsj2h","slide":19,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1024,435,22,22]}
+{"kind":"shape","id":"sh/x4ne1o32","slide":19,"bbox":[800,484,258,52]}
+{"kind":"textbox","id":"sh/a1wvqtkb","slide":19,"text":"Data & privasi","textPreview":"Data & privasi","textChars":14,"textLines":1,"bbox":[814,493,160,20]}
+{"kind":"textbox","id":"sh/v25wzelw","slide":19,"text":"Unduh atau hapus","textPreview":"Unduh atau hapus","textChars":16,"textLines":1,"bbox":[814,514,180,16]}
+{"kind":"textbox","id":"sh/8zedojml","slide":19,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1024,497,22,22]}
+{"kind":"shape","id":"sh/90nexo36","slide":19,"bbox":[800,546,258,52]}
+{"kind":"textbox","id":"sh/bulw7e5s","slide":19,"text":"Bantuan","textPreview":"Bantuan","textChars":7,"textLines":1,"bbox":[814,555,160,20]}
+{"kind":"textbox","id":"sh/q9cfe9o7","slide":19,"text":"Panduan orang tua","textPreview":"Panduan orang tua","textChars":17,"textLines":1,"bbox":[814,576,180,16]}
+{"kind":"textbox","id":"sh/dw3e9ony","slide":19,"text":"›","textPreview":"›","textChars":1,"textLines":1,"bbox":[1024,559,22,22]}
+{"kind":"shape","id":"sh/cvuxgj6d","slide":19,"bbox":[64,258,30,30]}
+{"kind":"textbox","id":"sh/zy5gbe54","slide":19,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,259,30,29]}
+{"kind":"textbox","id":"sh/yxcfi9oj","slide":19,"text":"Data minimum","textPreview":"Data minimum","textChars":12,"textLines":1,"bbox":[106,257,478,25]}
+{"kind":"textbox","id":"sh/l0nydonu","slide":19,"text":"Nama panggilan, rentang usia, progres, dan pengaturan.","textPreview":"Nama panggilan, rentang usia, progres, dan pengaturan.","textChars":54,"textLines":1,"bbox":[106,284,478,50]}
+{"kind":"shape","id":"sh/0zexkj69","slide":19,"bbox":[64,378,30,30]}
+{"kind":"textbox","id":"sh/n25gfy50","slide":19,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[64,379,30,29]}
+{"kind":"textbox","id":"sh/m1wfmtof","slide":19,"text":"Kontrol nyata","textPreview":"Kontrol nyata","textChars":13,"textLines":1,"bbox":[106,377,478,25]}
+{"kind":"textbox","id":"sh/654zixwr","slide":19,"text":"Unduh dan hapus data dapat dilakukan tanpa menghubungi admin.","textPreview":"Unduh dan hapus data dapat dilakukan tanpa menghubungi admin.","textChars":61,"textLines":1,"bbox":[106,404,478,50]}
+{"kind":"shape","id":"sh/76d0b2dc","slide":19,"bbox":[64,498,30,30]}
+{"kind":"textbox","id":"sh/87mhk7uh","slide":19,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[64,499,30,29]}
+{"kind":"textbox","id":"sh/t8vidcv2","slide":19,"text":"Tanpa foto anak","textPreview":"Tanpa foto anak","textChars":15,"textLines":1,"bbox":[106,497,478,25]}
+{"kind":"textbox","id":"sh/u94zmhcn","slide":19,"text":"Avatar ilustrasi menjadi pilihan standar MVP.","textPreview":"Avatar ilustrasi menjadi pilihan standar MVP.","textChars":45,"textLines":1,"bbox":[106,524,478,50]}
+{"kind":"textbox","id":"sh/vax0fmd8","slide":19,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/nznfe8","slide":19,"text":"Pengaturan privasi harus menyediakan akses, unduh, dan hapus data secara jelas."}
+{"kind":"slide","id":"sl/bsnsmv","slide":20,"title":"MISI 01","textShapes":14}
+{"kind":"textbox","id":"sh/fmx8vatg","slide":20,"text":"MISI 01","textPreview":"MISI 01","textChars":7,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/gn694ful","slide":20,"text":"Cari yang Sama melatih perhatian visual tanpa beban membaca","textPreview":"Cari yang Sama melatih perhatian visual tanpa beban membaca","textChars":59,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/1ozqxkb6","slide":20,"text":"Aktivitas pertama harus dapat dipahami melalui contoh dan audio.","textPreview":"Aktivitas pertama harus dapat dipahami melalui contoh dan audio.","textChars":64,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/6ho7y5cj","slide":20,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/rix8rat4","slide":20,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/sj6p0fup","slide":20,"bbox":[64,232,116,32]}
+{"kind":"textbox","id":"sh/tkfqt0ba","slide":20,"text":"3–4 MENIT","textPreview":"3–4 MENIT","textChars":9,"textLines":1,"bbox":[72,232,100,32]}
+{"kind":"shape","id":"sh/qd8rapc3","slide":20,"bbox":[192,232,174,32]}
+{"kind":"textbox","id":"sh/beh83ut8","slide":20,"text":"PERHATIAN VISUAL","textPreview":"PERHATIAN VISUAL","textChars":16,"textLines":1,"bbox":[200,232,158,32]}
+{"kind":"shape","id":"sh/3a90r254","slide":20,"bbox":[64,286,666,326]}
+{"kind":"textbox","id":"sh/i90jyx4j","slide":20,"text":"Pilih gambar yang sama dengan contoh","textPreview":"Pilih gambar yang sama dengan contoh","textChars":36,"textLines":1,"bbox":[92,312,610,32]}
+{"kind":"shape","id":"sh/5cb2tcna","slide":20,"bbox":[308,368,176,96]}
+{"kind":"textbox","id":"sh/4bi107mp","slide":20,"text":"▲ ●","textPreview":"▲ ●","textChars":3,"textLines":1,"bbox":[328,392,136,44]}
+{"kind":"shape","id":"sh/retkvm50","slide":20,"bbox":[104,500,170,78]}
+{"kind":"textbox","id":"sh/qdkj2h4f","slide":20,"text":"▲ ●","textPreview":"▲ ●","textChars":3,"textLines":1,"bbox":[120,518,138,42]}
+{"kind":"shape","id":"sh/dgb2xcn6","slide":20,"bbox":[302,500,170,78]}
+{"kind":"textbox","id":"sh/sf214rml","slide":20,"text":"● ▲","textPreview":"● ▲","textChars":3,"textLines":1,"bbox":[318,518,138,42]}
+{"kind":"shape","id":"sh/fitkzmlc","slide":20,"bbox":[500,500,170,78]}
+{"kind":"textbox","id":"sh/ehkj6h4r","slide":20,"text":"▲ ▲","textPreview":"▲ ▲","textChars":3,"textLines":1,"bbox":[516,518,138,42]}
+{"kind":"shape","id":"sh/a98vepsb","slide":20,"bbox":[774,286,442,326]}
+{"kind":"textbox","id":"sh/vahcnutg","slide":20,"text":"Instruksi\nAudio + contoh animasi singkat\n\nRespon benar\nSorot hijau, pujian proses, lanjut\n\nRespon belum tepat\nTidak ada silang merah; ulangi contoh\n\nSinyal tersimpan\nAkurasi dan kebutuhan bantuan","textPreview":"Instruksi | Audio + contoh animasi singkat |  | Respon benar | Sorot hijau, pujian proses, lanjut |  | Respon belum tepat | Tidak ada sil...","textChars":195,"textLines":11,"bbox":[802,366,360,210]}
+{"kind":"shape","id":"sh/wbqdgza1","slide":20,"bbox":[798,306,394,42]}
+{"kind":"textbox","id":"sh/xczepkbm","slide":20,"text":"Spesifikasi interaksi","textPreview":"Spesifikasi interaksi","textChars":21,"textLines":1,"bbox":[814,306,362,42]}
+{"kind":"textbox","id":"sh/mlova5sz","slide":20,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/bsnsmv","slide":20,"text":"Misi 1 mengukur perhatian visual secara ringan. Tidak menampilkan skor kepada anak."}
+{"kind":"slide","id":"sl/4d5n9l","slide":21,"title":"MISI 02","textShapes":11}
+{"kind":"textbox","id":"sh/gz6tonqd","slide":21,"text":"MISI 02","textPreview":"MISI 02","textChars":7,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/fyxcfi9s","slide":21,"text":"Ikuti Jejak menghubungkan gerak tangan dan urutan","textPreview":"Ikuti Jejak menghubungkan gerak tangan dan urutan","textChars":49,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/exobmd87","slide":21,"text":"Jejak cukup lebar untuk jari kecil dan tetap berhasil meski tidak presisi sempurna.","textPreview":"Jejak cukup lebar untuk jari kecil dan tetap berhasil meski tidak presisi sempurna.","textChars":83,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/pozulcru","slide":21,"text":"21","textPreview":"21","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/onqts7q9","slide":21,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/3mhcj29o","slide":21,"bbox":[64,232,116,32]}
+{"kind":"textbox","id":"sh/218bqx8j","slide":21,"text":"3–4 MENIT","textPreview":"3–4 MENIT","textChars":9,"textLines":1,"bbox":[72,232,100,32]}
+{"kind":"shape","id":"sh/5sva98rq","slide":21,"bbox":[192,232,160,32]}
+{"kind":"textbox","id":"sh/krmtg3q5","slide":21,"text":"MOTORIK HALUS","textPreview":"MOTORIK HALUS","textChars":13,"textLines":1,"bbox":[200,232,144,32]}
+{"kind":"shape","id":"sh/2dszu50r","slide":21,"bbox":[64,286,666,326]}
+{"kind":"textbox","id":"sh/3e10na1c","slide":21,"text":"Tarik dari titik awal ke bintang","textPreview":"Tarik dari titik awal ke bintang","textChars":32,"textLines":1,"bbox":[92,312,610,32]}
+{"kind":"shape","id":"sh/ofahwfix","slide":21,"bbox":[144,438,98,88]}
+{"kind":"shape","id":"sh/pgjipkji","slide":21,"bbox":[242,438,110,82]}
+{"kind":"shape","id":"sh/qhszyp03","slide":21,"bbox":[352,412,116,108]}
+{"kind":"shape","id":"sh/b2l0ru1o","slide":21,"bbox":[468,412,134,70]}
+{"kind":"shape","id":"sh/c3uh0zi9","slide":21,"bbox":[132,514,24,24]}
+{"kind":"shape","id":"sh/d43itkje","slide":21,"bbox":[230,426,24,24]}
+{"kind":"shape","id":"sh/y5cz2p0z","slide":21,"bbox":[340,508,24,24]}
+{"kind":"shape","id":"sh/z6l0vu1k","slide":21,"bbox":[456,400,24,24]}
+{"kind":"shape","id":"sh/va5gjuxs","slide":21,"bbox":[590,470,24,24]}
+{"kind":"textbox","id":"sh/u9wzapg7","slide":21,"text":"★","textPreview":"★","textChars":1,"textLines":1,"bbox":[574,434,56,56]}
+{"kind":"shape","id":"sh/hcnyl4fy","slide":21,"bbox":[774,286,442,326]}
+{"kind":"textbox","id":"sh/wbehczyd","slide":21,"text":"Instruksi\nIkuti jalur sampai bintang\n\nToleransi\nJejak lebar; deviasi kecil tetap diterima\n\nBantuan\nJalur menyala dari titik terakhir\n\nSinyal tersimpan\nSelesai, durasi, jumlah bantuan","textPreview":"Instruksi | Ikuti jalur sampai bintang |  | Toleransi | Jejak lebar; deviasi kecil tetap diterima |  | Bantuan | Jalur menyala dari titik...","textChars":182,"textLines":11,"bbox":[802,366,360,210]}
+{"kind":"shape","id":"sh/76lgfuhg","slide":21,"bbox":[798,306,394,42]}
+{"kind":"textbox","id":"sh/m5cz6pgb","slide":21,"text":"Spesifikasi interaksi","textPreview":"Spesifikasi interaksi","textChars":21,"textLines":1,"bbox":[814,306,362,42]}
+{"kind":"textbox","id":"sh/983yh4zm","slide":21,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/4d5n9l","slide":21,"text":"Misi 2 mengutamakan rasa berhasil dan koordinasi tangan-mata, bukan presisi."}
+{"kind":"slide","id":"sl/m509h6","slide":22,"title":"MISI 03","textShapes":16}
+{"kind":"textbox","id":"sh/fixcvy5c","slide":22,"text":"MISI 03","textPreview":"MISI 03","textChars":7,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/0j6t43mx","slide":22,"text":"Cerita Pendek melatih mendengar dan mengingat","textPreview":"Cerita Pendek melatih mendengar dan mengingat","textChars":45,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/1kfux8ni","slide":22,"text":"Anak mendengar cerita sangat singkat lalu memilih jawaban berbasis gambar.","textPreview":"Anak mendengar cerita sangat singkat lalu memilih jawaban berbasis gambar.","textChars":74,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/2l8bqd43","slide":22,"text":"22","textPreview":"22","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/nmhczi5o","slide":22,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/onqdsnm9","slide":22,"bbox":[64,232,116,32]}
+{"kind":"textbox","id":"sh/pozu1sne","slide":22,"text":"4–5 MENIT","textPreview":"4–5 MENIT","textChars":9,"textLines":1,"bbox":[72,232,100,32]}
+{"kind":"shape","id":"sh/ap8vud4z","slide":22,"bbox":[192,232,164,32]}
+{"kind":"textbox","id":"sh/bqhc3i5k","slide":22,"text":"BAHASA & CERITA","textPreview":"BAHASA & CERITA","textChars":15,"textLines":1,"bbox":[200,232,148,32]}
+{"kind":"shape","id":"sh/jy1sze98","slide":22,"bbox":[64,286,666,326]}
+{"kind":"shape","id":"sh/yxsr69sn","slide":22,"bbox":[92,312,52,52]}
+{"kind":"textbox","id":"sh/50ja1ory","slide":22,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[92,313,52,51]}
+{"kind":"textbox","id":"sh/kza98jad","slide":22,"text":"Dengarkan cerita","textPreview":"Dengarkan cerita","textChars":16,"textLines":1,"bbox":[160,320,480,30]}
+{"kind":"shape","id":"sh/bu1sve9w","slide":22,"bbox":[92,376,586,78]}
+{"kind":"textbox","id":"sh/at8r29sb","slide":22,"text":"“Lala membawa payung kuning saat hujan.”","textPreview":"“Lala membawa payung kuning saat hujan.”","textChars":40,"textLines":1,"bbox":[118,394,534,42]}
+{"kind":"textbox","id":"sh/xwjax4r2","slide":22,"text":"Payung Lala warna apa?","textPreview":"Payung Lala warna apa?","textChars":22,"textLines":1,"bbox":[92,478,586,30]}
+{"kind":"shape","id":"sh/wva94jah","slide":22,"bbox":[104,536,166,48]}
+{"kind":"textbox","id":"sh/fqls7y90","slide":22,"text":"BIRU","textPreview":"BIRU","textChars":4,"textLines":1,"bbox":[112,537,150,46]}
+{"kind":"shape","id":"sh/upcbetsv","slide":22,"bbox":[294,536,166,48]}
+{"kind":"textbox","id":"sh/qlgv6xc3","slide":22,"text":"KUNING","textPreview":"KUNING","textChars":6,"textLines":1,"bbox":[302,537,150,46]}
+{"kind":"shape","id":"sh/rmpcf2t8","slide":22,"bbox":[484,536,166,48]}
+{"kind":"textbox","id":"sh/cnyd87ut","slide":22,"text":"HIJAU","textPreview":"HIJAU","textChars":5,"textLines":1,"bbox":[492,537,150,46]}
+{"kind":"shape","id":"sh/do7uhcbe","slide":22,"bbox":[774,286,442,326]}
+{"kind":"textbox","id":"sh/epgvahcz","slide":22,"text":"Instruksi\nDengar cerita, lalu pilih gambar\n\nKontrol audio\nPutar ulang selalu tersedia\n\nBantuan\nPertanyaan dipendekkan, bukan dijawabkan\n\nSinyal tersimpan\nPutar ulang, jawaban, bantuan","textPreview":"Instruksi | Dengar cerita, lalu pilih gambar |  | Kontrol audio | Putar ulang selalu tersedia |  | Bantuan | Pertanyaan dipendekkan, buka...","textChars":183,"textLines":11,"bbox":[802,366,360,210]}
+{"kind":"shape","id":"sh/zqpcjmtk","slide":22,"bbox":[798,306,394,42]}
+{"kind":"textbox","id":"sh/0bydcru5","slide":22,"text":"Spesifikasi interaksi","textPreview":"Spesifikasi interaksi","textChars":21,"textLines":1,"bbox":[814,306,362,42]}
+{"kind":"textbox","id":"sh/1crelcbq","slide":22,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/m509h6","slide":22,"text":"Misi 3 menggunakan audio dan jawaban visual agar tidak bergantung pada kemampuan membaca."}
+{"kind":"slide","id":"sl/ya5pjl","slide":23,"title":"MISI 04","textShapes":17}
+{"kind":"textbox","id":"sh/x4n6tc7y","slide":23,"text":"MISI 04","textPreview":"MISI 04","textChars":7,"textLines":1,"bbox":[64,38,360,22]}
+{"kind":"textbox","id":"sh/a1wnix8n","slide":23,"text":"Bunyi Pertama mengenalkan kesadaran fonologis","textPreview":"Bunyi Pertama mengenalkan kesadaran fonologis","textChars":45,"textLines":1,"bbox":[64,72,1080,72]}
+{"kind":"textbox","id":"sh/v25or2p8","slide":23,"text":"Anak mencocokkan bunyi awal dengan gambar, bukan mengeja kata.","textPreview":"Anak mencocokkan bunyi awal dengan gambar, bukan mengeja kata.","textChars":62,"textLines":1,"bbox":[64,145,1080,34]}
+{"kind":"textbox","id":"sh/kre5orqp","slide":23,"text":"23","textPreview":"23","textChars":2,"textLines":1,"bbox":[1182,40,34,22]}
+{"kind":"shape","id":"sh/5sn6xc7a","slide":23,"bbox":[64,194,58,5]}
+{"kind":"shape","id":"sh/i5wnmh8j","slide":23,"bbox":[64,232,116,32]}
+{"kind":"textbox","id":"sh/jq5ovmp4","slide":23,"text":"3–4 MENIT","textPreview":"3–4 MENIT","textChars":9,"textLines":1,"bbox":[72,232,100,32]}
+{"kind":"shape","id":"sh/svypsrql","slide":23,"bbox":[192,232,186,32]}
+{"kind":"textbox","id":"sh/tw761w76","slide":23,"text":"KESADARAN BUNYI","textPreview":"KESADARAN BUNYI","textChars":15,"textLines":1,"bbox":[200,232,170,32]}
+{"kind":"shape","id":"sh/d4vah8vi","slide":23,"bbox":[64,286,666,326]}
+{"kind":"textbox","id":"sh/c3mt83ux","slide":23,"text":"Mana yang dimulai dengan bunyi /b/?","textPreview":"Mana yang dimulai dengan bunyi /b/?","textChars":35,"textLines":1,"bbox":[92,312,610,32]}
+{"kind":"shape","id":"sh/ridsfydc","slide":23,"bbox":[308,362,92,92]}
+{"kind":"textbox","id":"sh/qh4b6tcr","slide":23,"text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[308,363,92,91]}
+{"kind":"shape","id":"sh/18ful8be","slide":23,"bbox":[94,486,174,96]}
+{"kind":"textbox","id":"sh/076tc3u9","slide":23,"text":"●","textPreview":"●","textChars":1,"textLines":1,"bbox":[108,497,146,44]}
+{"kind":"textbox","id":"sh/z6xsjydo","slide":23,"text":"BOLA","textPreview":"BOLA","textChars":4,"textLines":1,"bbox":[108,546,146,22]}
+{"kind":"shape","id":"sh/e5obatc3","slide":23,"bbox":[292,486,174,96]}
+{"kind":"textbox","id":"sh/hcba94va","slide":23,"text":"◇","textPreview":"◇","textChars":1,"textLines":1,"bbox":[306,497,146,44]}
+{"kind":"textbox","id":"sh/gb2t0jup","slide":23,"text":"IKAN","textPreview":"IKAN","textChars":4,"textLines":1,"bbox":[306,546,146,22]}
+{"kind":"shape","id":"sh/8v6tgj2l","slide":23,"bbox":[490,486,174,96]}
+{"kind":"textbox","id":"sh/twfapo36","slide":23,"text":"◉","textPreview":"◉","textChars":1,"textLines":1,"bbox":[504,497,146,44]}
+{"kind":"textbox","id":"sh/6tobe9kf","slide":23,"text":"MATA","textPreview":"MATA","textChars":4,"textLines":1,"bbox":[504,546,146,22]}
+{"kind":"shape","id":"sh/7uxsnel0","slide":23,"bbox":[774,286,442,326]}
+{"kind":"textbox","id":"sh/gjqtkj2x","slide":23,"text":"Instruksi\nDengar bunyi, pilih gambar\n\nAudio\nBunyi dapat diputar ulang tanpa batas\n\nBantuan\nUcapkan bunyi lebih lambat + contoh lain\n\nSinyal tersimpan\nPilihan, putar ulang, bantuan","textPreview":"Instruksi | Dengar bunyi, pilih gambar |  | Audio | Bunyi dapat diputar ulang tanpa batas |  | Bantuan | Ucapkan bunyi lebih lambat + con...","textChars":179,"textLines":11,"bbox":[802,366,360,210]}
+{"kind":"shape","id":"sh/hkzuto32","slide":23,"bbox":[798,306,394,42]}
+{"kind":"textbox","id":"sh/uxobitkr","slide":23,"text":"Spesifikasi interaksi","textPreview":"Spesifikasi interaksi","textChars":21,"textLines":1,"bbox":[814,306,362,42]}
+{"kind":"textbox","id":"sh/vixsrelc","slide":23,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,686,420,16]}
+{"kind":"notes","id":"nt/ya5pjl","slide":23,"text":"Misi 4 menilai kesadaran bunyi awal tanpa menuntut anak membaca atau mengeja."}
+{"kind":"slide","id":"sl/qm90i9","slide":24,"title":"LANGKAH BERIKUTNYA","textShapes":17}
+{"kind":"textbox","id":"sh/psrm9gfu","slide":24,"text":"LANGKAH BERIKUTNYA","textPreview":"LANGKAH BERIKUTNYA","textChars":18,"textLines":1,"bbox":[64,52,360,22]}
+{"kind":"textbox","id":"sh/2p03ylwj","slide":24,"text":"Wireframe siap naik menjadi prototype klik","textPreview":"Wireframe siap naik menjadi prototype klik","textChars":42,"textLines":1,"bbox":[64,88,1070,62]}
+{"kind":"textbox","id":"sh/3q947qx4","slide":24,"text":"Prototype harus lulus tiga gerbang sebelum coding MVP dimulai.","textPreview":"Prototype harus lulus tiga gerbang sebelum coding MVP dimulai.","textChars":62,"textLines":1,"bbox":[64,158,900,32]}
+{"kind":"shape","id":"sh/cfil4vel","slide":24,"bbox":[64,238,332,222]}
+{"kind":"shape","id":"sh/dgrmd0f6","slide":24,"bbox":[88,262,52,52]}
+{"kind":"textbox","id":"sh/qt032lwf","slide":24,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[88,263,52,51]}
+{"kind":"textbox","id":"sh/be94bqx0","slide":24,"text":"Alur","textPreview":"Alur","textChars":4,"textLines":1,"bbox":[88,330,284,32]}
+{"kind":"textbox","id":"sh/0j2l8veh","slide":24,"text":"Orang tua menyelesaikan onboarding; anak menyelesaikan satu misi tanpa jalan buntu.","textPreview":"Orang tua menyelesaikan onboarding; anak menyelesaikan satu misi tanpa jalan buntu.","textChars":83,"textLines":1,"bbox":[88,378,284,62]}
+{"kind":"shape","id":"sh/lkbmh0f2","slide":24,"bbox":[436,238,332,222]}
+{"kind":"shape","id":"sh/1szqp0nu","slide":24,"bbox":[460,262,52,52]}
+{"kind":"textbox","id":"sh/0rqpgvmp","slide":24,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[460,263,52,51]}
+{"kind":"textbox","id":"sh/fqh8na54","slide":24,"text":"Kejelasan","textPreview":"Kejelasan","textChars":9,"textLines":1,"bbox":[460,330,284,32]}
+{"kind":"textbox","id":"sh/ep87e54j","slide":24,"text":"CTA utama, bantuan audio, PIN, dan progres dipahami tanpa penjelasan tambahan.","textPreview":"CTA utama, bantuan audio, PIN, dan progres dipahami tanpa penjelasan tambahan.","textChars":78,"textLines":1,"bbox":[460,378,284,62]}
+{"kind":"shape","id":"sh/pgjqtkn6","slide":24,"bbox":[808,238,332,222]}
+{"kind":"shape","id":"sh/ofapkfml","slide":24,"bbox":[832,262,52,52]}
+{"kind":"textbox","id":"sh/nuh8ra50","slide":24,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[832,263,52,51]}
+{"kind":"textbox","id":"sh/2t87i54f","slide":24,"text":"Kenyamanan","textPreview":"Kenyamanan","textChars":10,"textLines":1,"bbox":[832,330,284,32]}
+{"kind":"textbox","id":"sh/5kf6hgn2","slide":24,"text":"Bahasa, durasi, feedback, dan visual terasa aman bagi anak usia 4–5 tahun.","textPreview":"Bahasa, durasi, feedback, dan visual terasa aman bagi anak usia 4–5 tahun.","textChars":74,"textLines":1,"bbox":[832,378,284,62]}
+{"kind":"shape","id":"sh/4j6p8bmh","slide":24,"bbox":[64,506,1076,104]}
+{"kind":"textbox","id":"sh/w3apovud","slide":24,"text":"Sprint berikutnya","textPreview":"Sprint berikutnya","textChars":17,"textLines":1,"bbox":[90,528,220,26]}
+{"kind":"textbox","id":"sh/h4jqxgvi","slide":24,"text":"Bangun prototype klik 13 layar + 4 misi → uji dengan 3–5 orang tua → revisi → kunci UI kit untuk coding.","textPreview":"Bangun prototype klik 13 layar + 4 misi → uji dengan 3–5 orang tua → revisi → kunci UI kit untuk coding.","textChars":104,"textLines":1,"bbox":[90,564,1004,30]}
+{"kind":"shape","id":"sh/u1s7mlc7","slide":24,"bbox":[1120,610,18.2,11.7]}
+{"kind":"shape","id":"sh/v218vqds","slide":24,"bbox":[1142.1,598.3,18.2,11.7]}
+{"kind":"shape","id":"sh/47apsvu9","slide":24,"bbox":[1164.2,586.6,18.2,11.7]}
+{"kind":"textbox","id":"sh/58jq10vu","slide":24,"text":"★","textPreview":"★","textChars":1,"textLines":1,"bbox":[1188.25,563.2,22.1,22.1]}
+{"kind":"textbox","id":"sh/i5s7qlc3","slide":24,"text":"SETAPAK • UI/UX WIREFRAME PACK v1","textPreview":"SETAPAK • UI/UX WIREFRAME PACK v1","textChars":33,"textLines":1,"bbox":[64,682,420,16]}
+{"kind":"textbox","id":"sh/j618zqdo","slide":24,"text":"24","textPreview":"24","textChars":2,"textLines":1,"bbox":[1182,52,34,22]}
+{"kind":"notes","id":"nt/qm90i9","slide":24,"text":"Keputusan yang diminta: setujui arah wireframe untuk dilanjutkan ke prototype klik."}
