@@ -15,6 +15,7 @@
     "@supabase/ssr": "^0.12.3",
     "@supabase/supabase-js": "^2.110.8",
     "@vitejs/plugin-rsc": "latest",
+    "firebase": "12.17.0",
     "react": "latest",
     "react-dom": "latest",
     "vinext": "latest",

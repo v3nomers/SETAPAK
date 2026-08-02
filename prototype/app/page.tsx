@@ -4,6 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { AuthChangeEvent } from "@supabase/supabase-js";
 import { getSupabaseBrowserClient } from "../lib/supabase/client";
 import {
+  clearSetapakCloudData,
+  ensureAnonymousFirebaseUser,
+  loadSetapakCloudState,
+  migrateLocalProgressToFirestore,
+  saveSetapakLetter,
+  saveSetapakMission,
+} from "../lib/firebase/client";
+import {
   completedInWorld,
   missions,
   missionsForWorld,
@@ -2662,11 +2670,29 @@ function dataMessage(cause: unknown, fallback: string) {
   return message || fallback;
 }
 
+function cloudDataMessage(cause: unknown) {
+  const code =
+    typeof cause === "object" && cause && "code" in cause
+      ? String(cause.code)
+      : "";
+  if (
+    code.includes("operation-not-allowed") ||
+    code.includes("configuration-not-found")
+  ) {
+    return "Penyimpanan cloud menunggu aktivasi akses anonim Firebase. Progres tetap aman di perangkat ini.";
+  }
+  if (code.includes("permission-denied")) {
+    return "Penyimpanan cloud belum mendapat izin. Progres tetap aman di perangkat ini.";
+  }
+  return "Penyimpanan cloud belum tersambung. Progres tetap aman di perangkat ini.";
+}
+
 export default function SetapakPrototype() {
   const [screen, setScreen] = useState<Screen>("splash");
   const [authUserId, setAuthUserId] = useState<string | null>(null);
   const [authEmail, setAuthEmail] = useState("");
   const [childId, setChildId] = useState<string | null>(null);
+  const [cloudUserId, setCloudUserId] = useState<string | null>(null);
   const [parentMode, setParentMode] = useState<"setup" | "unlock">("setup");
   const [pin, setPin] = useState("1234");
   const [childName, setChildName] = useState("Aira");
@@ -2839,7 +2865,7 @@ export default function SetapakPrototype() {
   }, [childId]);
 
   useEffect(() => {
-    if (!childId) return;
+    if (!LOGIN_ENABLED || !childId) return;
     let active = true;
 
     async function loadLetterProgress() {
@@ -2864,6 +2890,77 @@ export default function SetapakPrototype() {
       active = false;
     };
   }, [childId]);
+
+  useEffect(() => {
+    if (LOGIN_ENABLED || typeof window === "undefined") return;
+    let active = true;
+
+    async function connectCloudData() {
+      try {
+        const userId = await ensureAnonymousFirebaseUser();
+        const cloud = await loadSetapakCloudState(userId);
+        if (!active) return;
+
+        const localMissionsRaw = JSON.parse(
+          window.localStorage.getItem(LOCAL_MISSION_PROGRESS_KEY) ?? "[]",
+        );
+        const localLettersRaw = JSON.parse(
+          window.localStorage.getItem("setapak-letter-progress:local") ?? "[]",
+        );
+        const localMissionIds = Array.isArray(localMissionsRaw)
+          ? localMissionsRaw.filter(
+              (value): value is number =>
+                Number.isInteger(value) && value >= 0 && value < missions.length,
+            )
+          : [];
+        const localLetters = Array.isArray(localLettersRaw)
+          ? localLettersRaw.filter(
+              (value): value is string =>
+                typeof value === "string" &&
+                letterPacks.some((pack) => pack.letter === value),
+            )
+          : [];
+        const mergedMissions = Array.from(
+          new Set([...localMissionIds, ...cloud.completedMissions]),
+        );
+        const mergedLetters = Array.from(
+          new Set([...localLetters, ...cloud.completedLetters]),
+        );
+        const nextName = cloud.nickname || childName;
+        const nextAge = cloud.age || age;
+
+        setCloudUserId(userId);
+        setChildName(nextName);
+        setAge(nextAge);
+        setCompleted(mergedMissions);
+        setLettersCompleted(mergedLetters);
+        window.localStorage.setItem(
+          LOCAL_MISSION_PROGRESS_KEY,
+          JSON.stringify(mergedMissions),
+        );
+        window.localStorage.setItem(
+          "setapak-letter-progress:local",
+          JSON.stringify(mergedLetters),
+        );
+
+        await migrateLocalProgressToFirestore(userId, {
+          nickname: nextName,
+          age: nextAge,
+          missions: mergedMissions
+            .map((id) => missions[id])
+            .filter((item): item is Mission => Boolean(item)),
+          letters: mergedLetters,
+        });
+      } catch (cause) {
+        if (active) setDataError(cloudDataMessage(cause));
+      }
+    }
+
+    void connectCloudData();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   function goTo(next: Screen) {
     setScreen(next);
@@ -2976,7 +3073,13 @@ export default function SetapakPrototype() {
       return next;
     });
 
-    if (authUserId && childId) {
+    if (!LOGIN_ENABLED) {
+      void (async () => {
+        const userId = cloudUserId ?? (await ensureAnonymousFirebaseUser());
+        setCloudUserId(userId);
+        await saveSetapakLetter(userId, letter);
+      })().catch((cause) => setDataError(cloudDataMessage(cause)));
+    } else if (authUserId && childId) {
       void getSupabaseBrowserClient()
         .from("letter_attempts")
         .upsert(
@@ -3011,6 +3114,13 @@ export default function SetapakPrototype() {
         }
         return next;
       });
+      try {
+        const userId = cloudUserId ?? (await ensureAnonymousFirebaseUser());
+        setCloudUserId(userId);
+        await saveSetapakMission(userId, mission);
+      } catch (cause) {
+        setDataError(cloudDataMessage(cause));
+      }
       goTo("reward");
       return;
     }
@@ -3068,7 +3178,18 @@ export default function SetapakPrototype() {
       return;
     }
 
-    if (!LOGIN_ENABLED || !authUserId || !childId) {
+    if (!LOGIN_ENABLED) {
+      setSaving(true);
+      setDataError("");
+      try {
+        const userId = cloudUserId ?? (await ensureAnonymousFirebaseUser());
+        await clearSetapakCloudData(userId);
+        setCloudUserId(userId);
+      } catch (cause) {
+        setDataError(cloudDataMessage(cause));
+        setSaving(false);
+        return;
+      }
       if (typeof window !== "undefined") {
         window.localStorage.removeItem(LOCAL_MISSION_PROGRESS_KEY);
         window.localStorage.removeItem("setapak-letter-progress:local");
@@ -3079,9 +3200,12 @@ export default function SetapakPrototype() {
       setAssessmentSignals([]);
       setCompleted([]);
       setLettersCompleted([]);
+      setSaving(false);
       goTo("home");
       return;
     }
+
+    if (!authUserId || !childId) return;
 
     setSaving(true);
     setDataError("");
